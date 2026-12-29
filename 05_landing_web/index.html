@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>By ROMI — Reseteo Enero en Playa del Carmen | Comida Saludable de Autor</title>
-  <meta name="description" content="Comida diaria saludable de autor, empacada al vacío, congelada y avalada por nutriólogo. Entregas a domicilio en Playa del Carmen. Lista en 3 minutos en microondas." />
+  <meta name="description" content="Comida saludable de autor, empacada al vacío y congelada en Playa del Carmen. Lista en 3 minutos en tu microondas y avalada por nutriólogo." />
   <meta name="theme-color" content="#3A6B4C" />
 
-  <!-- Open Graph / Compartir en WhatsApp y Redes -->
+  <!-- Open Graph / WhatsApp & Redes -->
   <meta property="og:title" content="By ROMI — Reseteo Enero en Playa del Carmen" />
-  <meta property="og:description" content="Baja los excesos de diciembre sin cocinar ni un minuto. Comida saludable de autor avalada por nutriólogo." />
+  <meta property="og:description" content="¿Otra vez ‘el lunes empiezo’? Baja los excesos de diciembre sin cocinar ni un minuto." />
   <meta property="og:image" content="./assets/landing_hero_16x9.png" />
   <meta property="og:type" content="website" />
 
@@ -30,8 +30,8 @@
               olive: "#3A6B4C",
               cream: "#FAF6F0",
               charcoal: "#1F2937",
-              border: "#E6DDD0",
-              sand: "#F2EBE0"
+              border: "#E8DFD3",
+              sand: "#F3ECE2"
             }
           },
           fontFamily: {
@@ -39,8 +39,8 @@
             sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"]
           },
           boxShadow: {
-            editorial: "0 18px 45px -20px rgba(125, 56, 22, 0.14)",
-            card: "0 8px 30px -12px rgba(31, 41, 55, 0.08)"
+            warm: "0 12px 32px -16px rgba(125, 56, 22, 0.14)",
+            editorial: "0 20px 48px -22px rgba(125, 56, 22, 0.18)"
           }
         }
       }
@@ -52,231 +52,235 @@
 </head>
 <body class="bg-brand-cream font-sans text-brand-charcoal antialiased selection:bg-brand-olive/20 selection:text-brand-charcoal">
 
-  <!-- 1. Cintillo superior (sin menú de navegación para conversión directa) -->
-  <div class="w-full bg-brand-olive px-4 py-2.5 text-center text-xs font-semibold tracking-wide text-brand-cream sm:text-sm">
+  <!-- 1. Top Announcement Bar (#3A6B4C / #FAF6F0) -->
+  <div class="w-full bg-brand-olive px-4 py-2.5 text-center text-[13px] font-semibold leading-snug tracking-wide text-brand-cream sm:text-sm">
     <span>📍 Entregas a domicilio en Playa del Carmen | Avalado por Nutriólogo</span>
   </div>
 
-  <!-- 2. Header limpio sobre crema #FAF6F0 con logo nítido y centrado -->
-  <header class="w-full border-b border-brand-border/70 bg-brand-cream">
-    <div class="mx-auto flex max-w-6xl items-center justify-center px-4 py-4 sm:py-5">
-      <div class="inline-flex items-center justify-center rounded-2xl bg-brand-cream px-4 py-1">
-        <img
-          src="./assets/firma_ok-removebg-preview.png"
-          alt="By ROMI — Comida saludable de autor"
-          class="h-14 w-auto object-contain sm:h-16"
-          width="180"
-          height="140"
-        />
-      </div>
+  <!-- 2. Minimal Header (#FAF6F0, zero nav links, crisp terracotta logo) -->
+  <header class="w-full border-b border-brand-border/80 bg-brand-cream">
+    <div class="mx-auto flex max-w-6xl items-center justify-center px-5 py-4 sm:py-5">
+      <img
+        src="./assets/firma_ok-removebg-preview.png"
+        alt="By ROMI — Comida saludable de autor"
+        class="h-14 w-auto object-contain sm:h-16"
+        width="180"
+        height="140"
+      />
     </div>
   </header>
 
   <main>
-    <!-- 3. Hero Section -->
-    <section class="relative overflow-hidden bg-brand-cream pb-14 pt-8 sm:pb-20 sm:pt-12">
-      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-12 lg:gap-12">
-        <!-- Columna de copy -->
-        <div class="order-2 text-center lg:order-1 lg:col-span-6 lg:text-left">
-          <div class="inline-flex items-center gap-2 rounded-full border border-brand-terracotta/20 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-brand-terracotta shadow-sm">
-            <span class="h-2 w-2 rounded-full bg-brand-olive"></span>
-            Campaña Reseteo Enero · 1 al 31 de enero
+    <!-- 3. Hero Section (Mobile-First stacked 390px, Desktop 2-column split on #FAF6F0) -->
+    <section class="bg-brand-cream pb-12 pt-6 sm:pb-18 sm:pt-12 lg:pb-20">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 sm:gap-10 lg:grid-cols-12 lg:gap-12">
+        <!-- Editorial visual photo -->
+        <div class="order-1 lg:order-2 lg:col-span-6">
+          <div class="overflow-hidden rounded-[26px] border border-brand-border bg-white p-2 shadow-editorial">
+            <img
+              src="./assets/landing_hero_16x9.png"
+              alt="Platillo saludable de autor By ROMI junto a 2 bolsas empacadas al vacío sobre piedra crema cálida"
+              class="aspect-[16/10] w-full rounded-[20px] object-cover object-right sm:aspect-video"
+              loading="eager"
+            />
           </div>
+        </div>
 
-          <h1 class="mt-5 font-serif text-3xl font-semibold leading-[1.12] tracking-tight text-brand-charcoal sm:text-4xl lg:text-5xl">
-            ¿Otra vez <span class="text-brand-terracotta">“el lunes empiezo”</span>?
+        <!-- Copy & Primary CTA -->
+        <div class="order-2 text-center lg:order-1 lg:col-span-6 lg:text-left">
+          <span class="inline-flex items-center gap-2 rounded-full border border-brand-terracotta/20 bg-white px-3.5 py-1.5 text-xs font-semibold text-brand-terracotta shadow-warm">
+            <span class="h-1.5 w-1.5 rounded-full bg-brand-olive"></span>
+            Campaña Reseteo Enero · 1 al 31 de enero
+          </span>
+
+          <h1 class="mt-4 font-serif text-[30px] font-semibold leading-[1.14] tracking-[-0.01em] text-brand-charcoal sm:text-4xl lg:text-[46px]">
+            ¿Otra vez <span class="text-brand-terracotta">‘el lunes empiezo’</span>?
             Baja los excesos de diciembre sin cocinar ni un minuto.
           </h1>
 
-          <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-brand-charcoal/80 sm:text-lg lg:mx-0">
-            Comida diaria saludable de autor, congelada y empacada al vacío en
-            <strong class="font-semibold text-brand-charcoal">Playa del Carmen</strong>.
-            Supervisada por nutriólogo y lista en solo <strong class="font-semibold text-brand-olive">3 minutos</strong> en el microondas.
+          <p class="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-brand-charcoal/80 sm:text-lg lg:mx-0">
+            Comida saludable de autor, empacada al vacío y congelada en Playa del Carmen.
+            Lista en <strong class="font-semibold text-brand-charcoal">3 minutos</strong> en tu microondas y avalada por nutriólogo.
           </p>
 
-          <div class="mt-7 flex flex-col items-center gap-3 sm:flex-row lg:justify-start">
+          <div class="mt-6 flex flex-col items-center sm:mt-7 lg:items-start">
             <a
               href="#formulario-menu"
-              class="inline-flex w-full items-center justify-center rounded-xl bg-brand-olive px-7 py-4 text-base font-bold text-brand-cream shadow-lg shadow-brand-olive/20 transition hover:bg-[#315C41] active:scale-[0.99] sm:w-auto"
+              class="inline-flex w-full items-center justify-center rounded-2xl bg-brand-olive px-7 py-4 text-[15px] font-bold text-brand-cream shadow-lg shadow-brand-olive/20 transition hover:bg-[#315C41] active:scale-[0.99] sm:w-auto sm:text-base"
             >
               Quiero ver el menú de enero
               <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
-            <a
-              href="#paquetes"
-              class="inline-flex w-full items-center justify-center rounded-xl border border-brand-terracotta/25 bg-white px-6 py-4 text-sm font-semibold text-brand-terracotta transition hover:bg-brand-sand sm:w-auto"
-            >
-              Ver paquetes semanales
-            </a>
           </div>
 
-          <!-- Chips de confianza -->
-          <div class="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-brand-charcoal/75 sm:text-sm lg:justify-start">
-            <span class="inline-flex items-center gap-1.5">
-              <svg class="h-4 w-4 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          <!-- Trust row chips -->
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-brand-charcoal/80 sm:gap-2.5 lg:justify-start">
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-brand-border bg-white px-3 py-1.5">
+              <svg class="h-3.5 w-3.5 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
               Avalado por Nutriólogo
             </span>
-            <span class="inline-flex items-center gap-1.5">
-              <svg class="h-4 w-4 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-brand-border bg-white px-3 py-1.5">
+              <svg class="h-3.5 w-3.5 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
               Empacado al vacío
             </span>
-            <span class="inline-flex items-center gap-1.5">
-              <svg class="h-4 w-4 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              Sin conservadores artificiales
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-brand-border bg-white px-3 py-1.5">
+              <svg class="h-3.5 w-3.5 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Sin conservadores
             </span>
-          </div>
-        </div>
-
-        <!-- Columna visual Hero -->
-        <div class="order-1 lg:order-2 lg:col-span-6">
-          <div class="relative overflow-hidden rounded-3xl border border-brand-border bg-white p-2 shadow-editorial">
-            <div class="overflow-hidden rounded-2xl">
-              <img
-                src="./assets/landing_hero_16x9.png"
-                alt="Platillo saludable de autor By ROMI acompañado de bolsas empacadas al vacío"
-                class="aspect-video w-full object-cover object-right sm:object-center"
-                loading="eager"
-              />
-            </div>
-            <!-- Sello flotante sobre el marco (sin tocar el logo) -->
-            <div class="mt-2 flex items-center justify-between gap-2 rounded-xl bg-brand-cream px-4 py-2.5 text-xs font-semibold text-brand-charcoal sm:text-sm">
-              <span class="text-brand-terracotta">Del congelador al plato en 3 min</span>
-              <span class="inline-flex items-center rounded-full bg-brand-olive/10 px-2.5 py-0.5 text-xs font-bold text-brand-olive">
-                Playa del Carmen
-              </span>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. Bloque de 3 dolores -->
-    <section class="border-y border-brand-border/80 bg-white py-14 sm:py-16">
-      <div class="mx-auto max-w-6xl px-4">
+    <!-- 4. 3 Pain Points Block ("Olvídate del caos de enero") -->
+    <section class="border-y border-brand-border bg-brand-sand/45 py-12 sm:py-16">
+      <div class="mx-auto max-w-6xl px-5">
         <div class="mx-auto max-w-2xl text-center">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand-terracotta">
-            Comer bien no debería agotarte
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-terracotta">
+            Calm luxury · cero estrés
           </p>
-          <h2 class="mt-2 font-serif text-2xl font-semibold text-brand-charcoal sm:text-3xl">
-            Empieza enero ligero, sin sacrificar tus tardes ni tu antojo
+          <h2 class="mt-2 font-serif text-[26px] font-semibold leading-tight text-brand-charcoal sm:text-3xl">
+            Olvídate del caos de enero
           </h2>
         </div>
 
-        <div class="mt-10 grid gap-5 sm:grid-cols-3">
-          <article class="rounded-2xl border border-brand-border bg-brand-cream/65 p-6 shadow-card">
-            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-terracotta/10 text-brand-terracotta">
-              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+        <div class="mt-8 grid gap-4 sm:grid-cols-3 sm:gap-5">
+          <article class="flex items-start gap-4 rounded-2xl border border-brand-border bg-white p-5 shadow-warm sm:flex-col sm:p-6">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-terracotta/15 bg-brand-cream text-brand-terracotta">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.5 6h13M9 21a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z" />
               </svg>
             </div>
-            <h3 class="mt-4 font-serif text-xl font-semibold text-brand-charcoal">Sin súper</h3>
-            <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">
-              Adiós a las filas, a calcular porciones y a tirar verduras olvidadas en el fondo del refri.
-            </p>
+            <div>
+              <h3 class="font-serif text-lg font-semibold text-brand-charcoal sm:text-xl">Sin ir al súper</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Deja atrás las filas, las compras impulsivas y la verdura echada a perder en el refri.
+              </p>
+            </div>
           </article>
 
-          <article class="rounded-2xl border border-brand-border bg-brand-cream/65 p-6 shadow-card">
-            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-terracotta/10 text-brand-terracotta">
-              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <article class="flex items-start gap-4 rounded-2xl border border-brand-border bg-white p-5 shadow-warm sm:flex-col sm:p-6">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-terracotta/15 bg-brand-cream text-brand-terracotta">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
               </svg>
             </div>
-            <h3 class="mt-4 font-serif text-xl font-semibold text-brand-charcoal">Sin trastes</h3>
-            <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">
-              Olvídate de la montaña de ollas, sartenes grasosos y tuppers sin tapa cada domingo por la noche.
-            </p>
+            <div>
+              <h3 class="font-serif text-lg font-semibold text-brand-charcoal sm:text-xl">Sin trastes ni tuppers</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Recupera tus tardes y domingos sin montañas de ollas, sartenes ni tapas perdidas.
+              </p>
+            </div>
           </article>
 
-          <article class="rounded-2xl border border-brand-border bg-brand-cream/65 p-6 shadow-card">
-            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-terracotta/10 text-brand-terracotta">
-              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <article class="flex items-start gap-4 rounded-2xl border border-brand-border bg-white p-5 shadow-warm sm:flex-col sm:p-6">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-terracotta/15 bg-brand-cream text-brand-terracotta">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 class="mt-4 font-serif text-xl font-semibold text-brand-charcoal">Sin comida rápida</h3>
-            <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">
-              Cuando tienes hambre real a las 3 PM, abres tu congelador y comes comida casera de autor en lugar de pedir lo de siempre.
-            </p>
+            <div>
+              <h3 class="font-serif text-lg font-semibold text-brand-charcoal sm:text-xl">Sin comida rápida</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Siempre tienes un platillo real y nutritivo listo para cuando llega el hambre.
+              </p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 5. Cómo funciona (3 pasos) -->
-    <section class="bg-brand-cream py-14 sm:py-16">
-      <div class="mx-auto max-w-6xl px-4">
+    <!-- 5. 3 Simple Steps ("Así funciona tu semana" — Vertical timeline mobile / 3-col desktop) -->
+    <section class="bg-brand-cream py-12 sm:py-16">
+      <div class="mx-auto max-w-6xl px-5">
         <div class="mx-auto max-w-2xl text-center">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand-olive">Así de simple</p>
-          <h2 class="mt-2 font-serif text-2xl font-semibold text-brand-charcoal sm:text-3xl">
-            Tu reseteo de enero en 3 pasos
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-olive">Simple y constante</p>
+          <h2 class="mt-2 font-serif text-[26px] font-semibold leading-tight text-brand-charcoal sm:text-3xl">
+            Así funciona tu semana
           </h2>
         </div>
 
-        <div class="mt-10 grid gap-6 md:grid-cols-3">
-          <div class="relative rounded-2xl border border-brand-border bg-white p-6 shadow-card">
-            <span class="font-serif text-3xl font-bold text-brand-terracotta/85">01</span>
-            <h3 class="mt-3 font-serif text-xl font-semibold text-brand-charcoal">Eliges tu paquete</h3>
-            <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">
-              Selecciona 5, 10 o 15 comidas semanales y te enviamos el menú actualizado de enero directo a tu WhatsApp.
-            </p>
+        <div class="relative mt-9 grid gap-5 md:grid-cols-3 md:gap-6">
+          <!-- Vertical connector line on mobile -->
+          <div class="absolute bottom-8 left-[29px] top-8 w-px bg-brand-terracotta/25 md:hidden" aria-hidden="true"></div>
+
+          <div class="relative flex items-start gap-4 md:flex-col md:rounded-2xl md:border md:border-brand-border md:bg-white md:p-6 md:shadow-warm">
+            <div class="relative z-10 flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-2xl border border-brand-terracotta/25 bg-white font-serif text-xl font-bold text-brand-terracotta shadow-sm md:h-auto md:w-auto md:border-0 md:bg-transparent md:p-0 md:text-3xl md:shadow-none">
+              01
+            </div>
+            <div class="rounded-2xl border border-brand-border bg-white p-4 shadow-warm md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+              <h3 class="font-serif text-lg font-semibold text-brand-charcoal sm:text-xl">01 · Eliges tu paquete</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                5, 10 o 15 comidas semanales según tu ritmo y objetivo de enero.
+              </p>
+            </div>
           </div>
 
-          <div class="relative rounded-2xl border border-brand-border bg-white p-6 shadow-card">
-            <span class="font-serif text-3xl font-bold text-brand-terracotta/85">02</span>
-            <h3 class="mt-3 font-serif text-xl font-semibold text-brand-charcoal">Recibes congelado en tu puerta</h3>
-            <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">
-              Entregamos tus platillos empacados al vacío a domicilio en Playa del Carmen para que los guardes sin ocupar espacio.
-            </p>
+          <div class="relative flex items-start gap-4 md:flex-col md:rounded-2xl md:border md:border-brand-border md:bg-white md:p-6 md:shadow-warm">
+            <div class="relative z-10 flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-2xl border border-brand-terracotta/25 bg-white font-serif text-xl font-bold text-brand-terracotta shadow-sm md:h-auto md:w-auto md:border-0 md:bg-transparent md:p-0 md:text-3xl md:shadow-none">
+              02
+            </div>
+            <div class="rounded-2xl border border-brand-border bg-white p-4 shadow-warm md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+              <h3 class="font-serif text-lg font-semibold text-brand-charcoal sm:text-xl">02 · Recibes congelado en tu puerta</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Entrega refrigerada en Playa del Carmen, sellado al vacío y listo para guardar.
+              </p>
+            </div>
           </div>
 
-          <div class="relative rounded-2xl border border-brand-border bg-white p-6 shadow-card">
-            <span class="font-serif text-3xl font-bold text-brand-olive">03</span>
-            <h3 class="mt-3 font-serif text-xl font-semibold text-brand-charcoal">3 min en microondas</h3>
-            <p class="mt-2 text-sm leading-relaxed text-brand-charcoal/80">
-              Calientas, abres, sirves caliente y disfrutas sabor de cocina real con porciones avaladas por nutriólogo.
-            </p>
+          <div class="relative flex items-start gap-4 md:flex-col md:rounded-2xl md:border md:border-brand-border md:bg-white md:p-6 md:shadow-warm">
+            <div class="relative z-10 flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-2xl border border-brand-olive/35 bg-white font-serif text-xl font-bold text-brand-olive shadow-sm md:h-auto md:w-auto md:border-0 md:bg-transparent md:p-0 md:text-3xl md:shadow-none">
+              03
+            </div>
+            <div class="rounded-2xl border border-brand-border bg-white p-4 shadow-warm md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+              <h3 class="font-serif text-lg font-semibold text-brand-charcoal sm:text-xl">03 · 3 min en microondas</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Sirves caliente y disfrutas cocina de autor equilibrada sin ensuciar nada.
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. Tarjetas de Paquetes Semanales (5, 10 y 15 comidas) -->
-    <section id="paquetes" class="border-y border-brand-border/80 bg-white py-14 sm:py-20">
-      <div class="mx-auto max-w-6xl px-4">
+    <!-- 6. Weekly Packages Cards (NO invented prices; pre-selects form) -->
+    <section id="paquetes" class="border-y border-brand-border bg-white py-14 sm:py-20">
+      <div class="mx-auto max-w-6xl px-5">
         <div class="mx-auto max-w-2xl text-center">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand-terracotta">Planes semanales</p>
-          <h2 class="mt-2 font-serif text-2xl font-semibold text-brand-charcoal sm:text-4xl">
-            Elige cuántas comidas quieres resolver esta semana
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-terracotta">Planes semanales</p>
+          <h2 class="mt-2 font-serif text-[26px] font-semibold leading-tight text-brand-charcoal sm:text-4xl">
+            Elige tu paquete de enero
           </h2>
           <p class="mt-3 text-sm text-brand-charcoal/75 sm:text-base">
-            Pide el menú de enero y recibe cotización según tus platillos elegidos y tu colonia en Playa del Carmen.
+            Te enviamos el menú vigente y disponibilidad para tu colonia directo por WhatsApp.
           </p>
         </div>
 
-        <div class="mt-10 grid gap-6 lg:grid-cols-3 lg:items-stretch">
-          <!-- Paquete 5 -->
-          <div class="flex flex-col rounded-3xl border border-brand-border bg-brand-cream/45 p-7 shadow-card">
+        <div class="mt-10 grid gap-5 lg:grid-cols-3 lg:items-stretch lg:gap-6">
+          <!-- Card 1: 5 comidas -->
+          <div class="flex flex-col rounded-3xl border border-brand-border bg-brand-cream/40 p-6 shadow-warm sm:p-7">
             <div>
               <span class="inline-flex rounded-full bg-brand-sand px-3 py-1 text-xs font-semibold text-brand-terracotta">
                 Arranque Semanal
               </span>
               <h3 class="mt-4 font-serif text-3xl font-bold text-brand-charcoal">5 comidas</h3>
-              <p class="mt-1 text-sm text-brand-charcoal/75">Ideal para tus comidas de lunes a viernes o para probar By ROMI.</p>
-
-              <ul class="mt-6 space-y-3 text-sm text-brand-charcoal/85">
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Ideal para comidas de oficina o probar el sabor artesanal de By ROMI.
+              </p>
+              <ul class="mt-6 space-y-2.5 text-sm text-brand-charcoal/85">
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Empacadas al vacío y listas para congelador</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Empaque al vacío listo para congelador</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Porciones balanceadas por nutriólogo</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Avalado por nutriólogo</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Menú semanal de autor rotativo</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Menú rotativo de enero</span>
                 </li>
               </ul>
             </div>
@@ -284,16 +288,16 @@
             <button
               type="button"
               data-select-package="5"
-              class="mt-8 w-full rounded-xl border-2 border-brand-olive bg-white px-5 py-3.5 text-sm font-bold text-brand-olive transition hover:bg-brand-olive hover:text-brand-cream"
+              class="mt-7 w-full rounded-2xl border-2 border-brand-olive bg-white px-5 py-3.5 text-sm font-bold text-brand-olive transition hover:bg-brand-olive hover:text-brand-cream"
             >
-              Elegir paquete de 5 comidas
+              Elegir 5 comidas
             </button>
           </div>
 
-          <!-- Paquete 10 (Destacado) -->
-          <div class="relative flex flex-col rounded-3xl border-2 border-brand-olive bg-brand-cream p-7 shadow-editorial lg:-translate-y-2">
-            <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-brand-olive px-4 py-1 text-xs font-bold uppercase tracking-wider text-brand-cream shadow-sm">
-              Más popular en enero
+          <!-- Card 2: 10 comidas (Highlighted) -->
+          <div class="relative flex flex-col rounded-3xl border-2 border-brand-olive bg-brand-cream p-6 shadow-editorial sm:p-7 lg:-translate-y-2">
+            <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-brand-olive px-4 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-brand-cream shadow-sm">
+              Más popular
             </span>
 
             <div>
@@ -301,24 +305,25 @@
                 Semana Completa
               </span>
               <h3 class="mt-4 font-serif text-3xl font-bold text-brand-charcoal">10 comidas</h3>
-              <p class="mt-1 text-sm text-brand-charcoal/80">Comida y cena resueltas de lunes a viernes para ver resultados reales en enero.</p>
-
-              <ul class="mt-6 space-y-3 text-sm text-brand-charcoal/90">
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/80">
+                Comidas y cenas resueltas de lunes a viernes para resultados constantes.
+              </p>
+              <ul class="mt-6 space-y-2.5 text-sm text-brand-charcoal/90">
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>10 platillos variados</strong> para evitar la rutina</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span><strong>10 platillos variados</strong> de autor</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                   <span>Supervisado y avalado por nutriólogo</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Ahorras horas de súper, cocina y limpieza</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Entrega refrigerada en Playa del Carmen</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Entrega directa a tu casa u oficina en PDC</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Listo en 3 minutos sin lavar trastes</span>
                 </li>
               </ul>
             </div>
@@ -326,33 +331,34 @@
             <button
               type="button"
               data-select-package="10"
-              class="mt-8 w-full rounded-xl bg-brand-olive px-5 py-4 text-sm font-bold text-brand-cream shadow-lg shadow-brand-olive/20 transition hover:bg-[#315C41]"
+              class="mt-7 w-full rounded-2xl bg-brand-olive px-5 py-4 text-sm font-bold text-brand-cream shadow-lg shadow-brand-olive/20 transition hover:bg-[#315C41]"
             >
-              Elegir paquete de 10 comidas
+              Elegir 10 comidas
             </button>
           </div>
 
-          <!-- Paquete 15 -->
-          <div class="flex flex-col rounded-3xl border border-brand-border bg-brand-cream/45 p-7 shadow-card">
+          <!-- Card 3: 15 comidas -->
+          <div class="flex flex-col rounded-3xl border border-brand-border bg-brand-cream/40 p-6 shadow-warm sm:p-7">
             <div>
               <span class="inline-flex rounded-full bg-brand-terracotta/10 px-3 py-1 text-xs font-semibold text-brand-terracotta">
                 Reseteo Total Enero
               </span>
               <h3 class="mt-4 font-serif text-3xl font-bold text-brand-charcoal">15 comidas</h3>
-              <p class="mt-1 text-sm text-brand-charcoal/75">Ideal para parejas o para cubrir tu plan completo con disciplina sin esfuerzo.</p>
-
-              <ul class="mt-6 space-y-3 text-sm text-brand-charcoal/85">
+              <p class="mt-1.5 text-sm leading-relaxed text-brand-charcoal/75">
+                Control total de tu nutrición sin cocinar. Ideal para disciplina completa o pareja.
+              </p>
+              <ul class="mt-6 space-y-2.5 text-sm text-brand-charcoal/85">
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                   <span>Máxima variedad del menú de temporada</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Porciones medidas y balance nutricional</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Porciones y macros controlados</span>
                 </li>
                 <li class="flex items-start gap-2.5">
-                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span>Cero imprevistos: siempre hay comida lista</span>
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span>Cero imprevistos toda la semana</span>
                 </li>
               </ul>
             </div>
@@ -360,55 +366,53 @@
             <button
               type="button"
               data-select-package="15"
-              class="mt-8 w-full rounded-xl border-2 border-brand-olive bg-white px-5 py-3.5 text-sm font-bold text-brand-olive transition hover:bg-brand-olive hover:text-brand-cream"
+              class="mt-7 w-full rounded-2xl border-2 border-brand-olive bg-white px-5 py-3.5 text-sm font-bold text-brand-olive transition hover:bg-brand-olive hover:text-brand-cream"
             >
-              Elegir paquete de 15 comidas
+              Elegir 15 comidas
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. Respaldo del Nutriólogo -->
-    <section class="bg-brand-cream py-14 sm:py-16">
-      <div class="mx-auto max-w-5xl px-4">
-        <div class="overflow-hidden rounded-3xl border border-brand-terracotta/20 bg-white p-7 shadow-editorial sm:p-10">
-          <div class="grid items-center gap-8 md:grid-cols-12">
+    <!-- 7. Nutritionist Endorsement Section (Warm cream-tinted split card) -->
+    <section class="bg-brand-cream py-12 sm:py-16">
+      <div class="mx-auto max-w-5xl px-5">
+        <div class="rounded-3xl border border-brand-border bg-brand-sand/55 p-6 shadow-editorial sm:p-10">
+          <div class="grid items-center gap-7 md:grid-cols-12 md:gap-9">
             <div class="md:col-span-5">
-              <div class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-terracotta/10 text-brand-terracotta">
-                <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <div class="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-brand-terracotta/20 bg-white text-brand-terracotta shadow-warm">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                 </svg>
               </div>
-              <p class="mt-4 text-xs font-bold uppercase tracking-[0.18em] text-brand-terracotta">
-                Respaldo nutricional
+              <p class="mt-4 text-[11px] font-bold uppercase tracking-[0.2em] text-brand-terracotta">
+                Avalado por Nutriólogo
               </p>
-              <h2 class="mt-2 font-serif text-2xl font-semibold text-brand-charcoal sm:text-3xl">
-                Cocina de autor avalada por nutriólogo
+              <h2 class="mt-2 font-serif text-2xl font-semibold leading-tight text-brand-charcoal sm:text-3xl">
+                Equilibrio real en cada platillo
               </h2>
+              <p class="mt-3 text-sm leading-relaxed text-brand-charcoal/80">
+                Cada menú de By ROMI combina técnica culinaria de autor con supervisión nutricional para ayudarte a retomar hábitos sin dietas restrictivas.
+              </p>
             </div>
 
-            <div class="md:col-span-7">
-              <p class="text-sm leading-relaxed text-brand-charcoal/85 sm:text-base">
-                En <strong>By ROMI</strong> no hacemos comida “de dieta” sin sabor. Cada receta se diseña con técnica culinaria artesanal y se supervisa junto con nutriólogo para equilibrar proteína real, vegetales frescos y carbohidratos de calidad.
-              </p>
-              <div class="mt-6 grid gap-3 sm:grid-cols-2">
-                <div class="flex items-center gap-2.5 rounded-xl bg-brand-cream px-4 py-3 text-sm font-medium text-brand-charcoal">
-                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-olive"></span>
-                  Porciones y macros equilibrados
-                </div>
-                <div class="flex items-center gap-2.5 rounded-xl bg-brand-cream px-4 py-3 text-sm font-medium text-brand-charcoal">
-                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-olive"></span>
-                  Sellado al vacío que conserva frescura
-                </div>
-                <div class="flex items-center gap-2.5 rounded-xl bg-brand-cream px-4 py-3 text-sm font-medium text-brand-charcoal">
-                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-olive"></span>
-                  Ingredientes reales sin ultraprocesados
-                </div>
-                <div class="flex items-center gap-2.5 rounded-xl bg-brand-cream px-4 py-3 text-sm font-medium text-brand-charcoal">
-                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-olive"></span>
-                  Listo para tu objetivo de enero
-                </div>
+            <div class="grid gap-3 sm:grid-cols-2 md:col-span-7">
+              <div class="flex items-start gap-3 rounded-2xl border border-brand-border bg-white p-4 shadow-warm">
+                <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span class="text-sm font-medium leading-snug text-brand-charcoal">Balance de porciones diseñado para tu reseteo de enero</span>
+              </div>
+              <div class="flex items-start gap-3 rounded-2xl border border-brand-border bg-white p-4 shadow-warm">
+                <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span class="text-sm font-medium leading-snug text-brand-charcoal">Ingredientes reales cocinados por chef desde cero</span>
+              </div>
+              <div class="flex items-start gap-3 rounded-2xl border border-brand-border bg-white p-4 shadow-warm">
+                <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span class="text-sm font-medium leading-snug text-brand-charcoal">Control de macros en proteínas, vegetales y granos</span>
+              </div>
+              <div class="flex items-start gap-3 rounded-2xl border border-brand-border bg-white p-4 shadow-warm">
+                <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-olive" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span class="text-sm font-medium leading-snug text-brand-charcoal">Conservación natural al vacío y congelación, sin conservadores</span>
               </div>
             </div>
           </div>
@@ -416,19 +420,16 @@
       </div>
     </section>
 
-    <!-- 8. Formulario de Captación Rápida (GHL Webhook + UTMs + Pixel + WhatsApp) -->
-    <section id="formulario-menu" class="scroll-mt-6 border-y border-brand-border/80 bg-brand-sand/55 py-14 sm:py-20">
-      <div class="mx-auto max-w-xl px-4">
-        <div class="rounded-3xl border border-brand-border bg-white p-6 shadow-editorial sm:p-9">
+    <!-- 8. Quick Lead Capture Form Card (#formulario-menu) -->
+    <section id="formulario-menu" class="scroll-mt-6 border-y border-brand-border bg-brand-sand/45 py-14 sm:py-20">
+      <div class="mx-auto max-w-lg px-5">
+        <div class="rounded-[28px] border border-brand-border bg-white p-6 shadow-editorial sm:p-9">
           <div class="text-center">
-            <span class="inline-flex rounded-full bg-brand-olive/10 px-3.5 py-1 text-xs font-bold text-brand-olive">
-              Cupos semanales en Playa del Carmen
-            </span>
-            <h2 class="mt-3 font-serif text-2xl font-semibold text-brand-charcoal sm:text-3xl">
+            <h2 class="font-serif text-[26px] font-semibold leading-tight text-brand-charcoal sm:text-3xl">
               Recibe el menú de enero por WhatsApp
             </h2>
-            <p class="mt-2 text-sm text-brand-charcoal/75">
-              Completa tus datos en 20 segundos y te enviamos disponibilidad, menú y entrega para tu colonia.
+            <p class="mt-2.5 text-sm leading-relaxed text-brand-charcoal/75">
+              Déjanos tus datos y te enviamos disponibilidad y menú de tu zona en Playa del Carmen.
             </p>
           </div>
 
@@ -438,6 +439,7 @@
             <input type="hidden" id="utm_medium" name="utm_medium" value="" />
             <input type="hidden" id="utm_campaign" name="utm_campaign" value="" />
             <input type="hidden" id="utm_content" name="utm_content" value="" />
+            <input type="hidden" id="paquete" name="paquete" value="10" />
 
             <!-- Nombre -->
             <div>
@@ -451,14 +453,14 @@
                 required
                 autocomplete="given-name"
                 placeholder="Ej. Ana López"
-                class="mt-1.5 w-full rounded-xl border border-brand-border bg-brand-cream/40 px-4 py-3 text-sm text-brand-charcoal placeholder:text-brand-charcoal/40 focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
+                class="mt-1.5 w-full rounded-2xl border border-brand-border bg-brand-cream/40 px-4 py-3.5 text-sm text-brand-charcoal placeholder:text-brand-charcoal/40 focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
               />
             </div>
 
-            <!-- WhatsApp -->
+            <!-- WhatsApp (10 dígitos) -->
             <div>
               <label for="whatsapp" class="block text-sm font-semibold text-brand-charcoal">
-                WhatsApp <span class="text-brand-terracotta">*</span>
+                WhatsApp (10 dígitos) <span class="text-brand-terracotta">*</span>
               </label>
               <input
                 type="tel"
@@ -468,7 +470,7 @@
                 autocomplete="tel"
                 inputmode="tel"
                 placeholder="Ej. 984 123 4567"
-                class="mt-1.5 w-full rounded-xl border border-brand-border bg-brand-cream/40 px-4 py-3 text-sm text-brand-charcoal placeholder:text-brand-charcoal/40 focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
+                class="mt-1.5 w-full rounded-2xl border border-brand-border bg-brand-cream/40 px-4 py-3.5 text-sm text-brand-charcoal placeholder:text-brand-charcoal/40 focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
               />
             </div>
 
@@ -483,8 +485,8 @@
                 name="colonia"
                 required
                 list="colonias-pdc"
-                placeholder="Ej. Playacar, Centro, Gonzalo Guerrero, Ejidal…"
-                class="mt-1.5 w-full rounded-xl border border-brand-border bg-brand-cream/40 px-4 py-3 text-sm text-brand-charcoal placeholder:text-brand-charcoal/40 focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
+                placeholder="Ej. Playacar, Centro, Gonzalo Guerrero…"
+                class="mt-1.5 w-full rounded-2xl border border-brand-border bg-brand-cream/40 px-4 py-3.5 text-sm text-brand-charcoal placeholder:text-brand-charcoal/40 focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
               />
               <datalist id="colonias-pdc">
                 <option value="Playacar"></option>
@@ -502,18 +504,17 @@
               </datalist>
             </div>
 
-            <!-- Paquete de interés (select + pills táctiles sincronizados) -->
+            <!-- Paquete de interés (segmented selector: 5 / 10 / 15 comidas) -->
             <div>
-              <label for="paquete" class="block text-sm font-semibold text-brand-charcoal">
+              <span class="block text-sm font-semibold text-brand-charcoal">
                 Paquete de interés <span class="text-brand-terracotta">*</span>
-              </label>
-
-              <div class="mt-2 grid grid-cols-3 gap-2">
+              </span>
+              <div class="mt-2 grid grid-cols-3 gap-2 rounded-2xl border border-brand-border bg-brand-cream/60 p-1.5" role="group" aria-label="Paquete de interés">
                 <button
                   type="button"
                   data-package-pill="5"
                   aria-pressed="false"
-                  class="rounded-xl border border-brand-border bg-white px-2 py-2.5 text-center text-xs font-bold text-brand-charcoal transition sm:text-sm"
+                  class="rounded-xl border border-[#E8DFD3] bg-white px-2 py-3 text-center text-xs font-bold text-brand-charcoal transition sm:text-sm"
                 >
                   5 comidas
                 </button>
@@ -521,7 +522,7 @@
                   type="button"
                   data-package-pill="10"
                   aria-pressed="true"
-                  class="rounded-xl border border-brand-olive bg-brand-olive px-2 py-2.5 text-center text-xs font-bold text-brand-cream shadow-sm transition sm:text-sm"
+                  class="rounded-xl border border-brand-olive bg-brand-olive px-2 py-3 text-center text-xs font-bold text-brand-cream shadow-sm transition sm:text-sm"
                 >
                   10 comidas
                 </button>
@@ -529,32 +530,21 @@
                   type="button"
                   data-package-pill="15"
                   aria-pressed="false"
-                  class="rounded-xl border border-brand-border bg-white px-2 py-2.5 text-center text-xs font-bold text-brand-charcoal transition sm:text-sm"
+                  class="rounded-xl border border-[#E8DFD3] bg-white px-2 py-3 text-center text-xs font-bold text-brand-charcoal transition sm:text-sm"
                 >
                   15 comidas
                 </button>
               </div>
-
-              <select
-                id="paquete"
-                name="paquete"
-                required
-                class="mt-2.5 w-full rounded-xl border border-brand-border bg-brand-cream/40 px-4 py-3 text-sm text-brand-charcoal focus:border-brand-olive focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-olive/20"
-              >
-                <option value="5">Paquete de 5 comidas (Arranque Semanal)</option>
-                <option value="10" selected>Paquete de 10 comidas (Semana Completa — Más popular)</option>
-                <option value="15">Paquete de 15 comidas (Reseteo Total Enero)</option>
-              </select>
             </div>
 
-            <!-- Feedback de error / éxito -->
-            <div id="form-feedback" class="hidden rounded-xl border p-4 text-sm" role="status" aria-live="polite"></div>
+            <!-- Feedback -->
+            <div id="form-feedback" class="hidden rounded-2xl border p-4 text-sm" role="status" aria-live="polite"></div>
 
-            <!-- Botón de envío -->
+            <!-- Submit Button -->
             <button
               type="submit"
               id="submit-btn"
-              class="inline-flex w-full items-center justify-center rounded-xl bg-brand-olive px-6 py-4 text-base font-bold text-brand-cream shadow-lg shadow-brand-olive/20 transition hover:bg-[#315C41] active:scale-[0.99] disabled:cursor-wait disabled:opacity-75"
+              class="inline-flex w-full items-center justify-center rounded-2xl bg-brand-olive px-6 py-4 text-base font-bold text-brand-cream shadow-lg shadow-brand-olive/20 transition hover:bg-[#315C41] active:scale-[0.99] disabled:cursor-wait disabled:opacity-75"
             >
               <span id="submit-btn-text">Ver menú en WhatsApp</span>
               <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
@@ -563,25 +553,25 @@
             </button>
 
             <p class="text-center text-xs text-brand-charcoal/60">
-              Atención directa en WhatsApp · Entregas exclusivas en Playa del Carmen.
+              Respuesta directa en WhatsApp · Tus datos están protegidos.
             </p>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- 9. Preguntas Frecuentes (FAQ) -->
-    <section class="bg-brand-cream py-14 sm:py-16">
-      <div class="mx-auto max-w-3xl px-4">
+    <!-- 9. FAQ Accordion (5 exact Stitch questions) -->
+    <section class="bg-brand-cream py-12 sm:py-16">
+      <div class="mx-auto max-w-3xl px-5">
         <div class="text-center">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-brand-terracotta">Dudas rápidas</p>
-          <h2 class="mt-2 font-serif text-2xl font-semibold text-brand-charcoal sm:text-3xl">
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-terracotta">Dudas frecuentes</p>
+          <h2 class="mt-2 font-serif text-[26px] font-semibold text-brand-charcoal sm:text-3xl">
             Preguntas frecuentes
           </h2>
         </div>
 
         <div class="mt-8 space-y-3">
-          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white">
+          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white shadow-warm">
             <button
               type="button"
               class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-brand-charcoal sm:text-base"
@@ -592,11 +582,11 @@
               <span class="faq-icon shrink-0 text-xl font-light text-brand-terracotta transition-transform duration-200">+</span>
             </button>
             <div id="faq-panel-1" class="hidden px-5 pb-4 text-sm leading-relaxed text-brand-charcoal/80">
-              Confirmamos tu colonia por WhatsApp y coordinamos la entrega a domicilio en Playa del Carmen manteniendo tus platillos bien fríos y sellados hasta tu puerta.
+              Confirmamos tu colonia por WhatsApp y coordinamos entrega refrigerada directa a tu puerta en Playa del Carmen para mantener tus platillos en temperatura ideal.
             </div>
           </div>
 
-          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white">
+          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white shadow-warm">
             <button
               type="button"
               class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-brand-charcoal sm:text-base"
@@ -607,41 +597,41 @@
               <span class="faq-icon shrink-0 text-xl font-light text-brand-terracotta transition-transform duration-200">+</span>
             </button>
             <div id="faq-panel-2" class="hidden px-5 pb-4 text-sm leading-relaxed text-brand-charcoal/80">
-              Gracias al empaque al vacío y congelación controlada, tus comidas conservan textura, sabor y nutrientes por semanas en tu congelador sin necesidad de conservadores artificiales.
+              Gracias al sellado al vacío y la congelación controlada, conservan sabor, textura y nutrientes durante semanas en tu congelador sin conservadores artificiales.
             </div>
           </div>
 
-          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white">
+          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white shadow-warm">
             <button
               type="button"
               class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-brand-charcoal sm:text-base"
               aria-expanded="false"
               aria-controls="faq-panel-3"
             >
-              <span>¿Realmente están listas en 3 minutos en microondas?</span>
+              <span>¿Necesito algún utensilio especial para calentarlas?</span>
               <span class="faq-icon shrink-0 text-xl font-light text-brand-terracotta transition-transform duration-200">+</span>
             </button>
             <div id="faq-panel-3" class="hidden px-5 pb-4 text-sm leading-relaxed text-brand-charcoal/80">
-              Sí. Solo calientas según las indicaciones del empaque, cortas la bolsa, sirves en tu plato y disfrutas un platillo caliente con sabor casero de autor en minutos.
+              No. Solo necesitas tu microondas (3 minutos siguiendo la guía del empaque), unas tijeras para abrir la bolsa y tu plato favorito.
             </div>
           </div>
 
-          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white">
+          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white shadow-warm">
             <button
               type="button"
               class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-brand-charcoal sm:text-base"
               aria-expanded="false"
               aria-controls="faq-panel-4"
             >
-              <span>¿Los platillos están avalados por nutriólogo?</span>
+              <span>¿Realmente están avaladas por nutriólogo?</span>
               <span class="faq-icon shrink-0 text-xl font-light text-brand-terracotta transition-transform duration-200">+</span>
             </button>
             <div id="faq-panel-4" class="hidden px-5 pb-4 text-sm leading-relaxed text-brand-charcoal/80">
-              Sí. Nuestro menú es supervisado y avalado por nutriólogo para ofrecer porciones equilibradas ideales si buscas retomar hábitos y bajar los excesos de diciembre.
+              Sí. Cada receta es supervisada y avalada por nutriólogo para asegurar porciones equilibradas de proteína, carbohidratos de calidad y vegetales reales.
             </div>
           </div>
 
-          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white">
+          <div class="overflow-hidden rounded-2xl border border-brand-border bg-white shadow-warm">
             <button
               type="button"
               class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-brand-charcoal sm:text-base"
@@ -652,7 +642,7 @@
               <span class="faq-icon shrink-0 text-xl font-light text-brand-terracotta transition-transform duration-200">+</span>
             </button>
             <div id="faq-panel-5" class="hidden px-5 pb-4 text-sm leading-relaxed text-brand-charcoal/80">
-              Al enviar el formulario te redirigimos directo a nuestro WhatsApp con tu paquete seleccionado. Ahí te compartimos el menú de enero para que armes tu combinación favorita.
+              Al enviar el formulario te abrimos WhatsApp con tu paquete seleccionado. Ahí te enviamos el menú vigente de enero para que armes tu combinación.
             </div>
           </div>
         </div>
@@ -660,18 +650,16 @@
     </section>
   </main>
 
-  <!-- 10. Footer limpio sobre #FAF6F0 -->
+  <!-- 10. Minimal Footer (#FAF6F0) -->
   <footer class="border-t border-brand-border bg-brand-cream py-10">
-    <div class="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 px-4 text-center">
-      <div class="inline-flex items-center justify-center rounded-2xl bg-brand-cream px-4 py-1">
-        <img
-          src="./assets/firma_ok-removebg-preview.png"
-          alt="By ROMI"
-          class="h-12 w-auto object-contain"
-        />
-      </div>
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 px-5 text-center">
+      <img
+        src="./assets/firma_ok-removebg-preview.png"
+        alt="By ROMI"
+        class="h-12 w-auto object-contain"
+      />
       <p class="text-sm font-medium text-brand-charcoal/80">
-        Playa del Carmen, Quintana Roo · Entregas a domicilio
+        Playa del Carmen, Quintana Roo
       </p>
       <a
         href="https://wa.me/522711049733"
@@ -679,23 +667,23 @@
         rel="noopener noreferrer"
         class="text-sm font-semibold text-brand-olive underline decoration-brand-olive/30 underline-offset-4 hover:decoration-brand-olive"
       >
-        WhatsApp: +52 271 104 9733
+        +52 271 104 9733
       </a>
       <p class="mt-2 text-xs text-brand-charcoal/55">
-        © 2026 By ROMI · Campaña Reseteo Enero
+        Campaña Reseteo Enero · By ROMI
       </p>
     </div>
   </footer>
 
-  <!-- 11. Botón flotante discreto de WhatsApp -->
+  <!-- 11. Discreet Floating WhatsApp Button (calm luxury — no pulse) -->
   <a
-    href="https://wa.me/522711049733?text=Hola%20By%20ROMI%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20Reseteo%20Enero%20en%20Playa%20del%20Carmen."
+    href="https://wa.me/522711049733?text=Hola%20By%20ROMI%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20campa%C3%B1a%20Reseteo%20Enero%20en%20Playa%20del%20Carmen."
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Escribir a By ROMI por WhatsApp"
-    class="fixed bottom-5 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-brand-olive text-white shadow-xl shadow-brand-olive/30 transition hover:scale-105 hover:bg-[#315C41] focus:outline-none focus:ring-4 focus:ring-brand-olive/30"
+    class="fixed bottom-5 right-5 z-40 inline-flex h-13 w-13 items-center justify-center rounded-full bg-brand-olive p-3.5 text-white shadow-lg shadow-brand-charcoal/15 transition hover:bg-[#315C41] focus:outline-none focus:ring-4 focus:ring-brand-olive/25"
   >
-    <svg class="h-7 w-7 fill-current" viewBox="0 0 32 32" aria-hidden="true">
+    <svg class="h-6 w-6 fill-current" viewBox="0 0 32 32" aria-hidden="true">
       <path d="M16.004 3C8.832 3 3 8.83 3 16c0 2.29.6 4.525 1.74 6.495L3 29l6.678-1.714A12.94 12.94 0 0016.004 29C23.175 29 29 23.17 29 16S23.175 3 16.004 3zm0 23.667a10.62 10.62 0 01-5.417-1.482l-.389-.231-3.963 1.017 1.058-3.86-.254-.398A10.635 10.635 0 015.337 16c0-5.882 4.785-10.667 10.667-10.667 5.881 0 10.666 4.785 10.666 10.667 0 5.882-4.785 10.667-10.666 10.667zm5.853-7.988c-.32-.16-1.894-.934-2.187-1.04-.294-.107-.507-.16-.72.16-.214.32-.827 1.04-1.014 1.253-.187.213-.374.24-.694.08-.32-.16-1.351-.498-2.574-1.588-.951-.848-1.594-1.896-1.78-2.216-.187-.32-.02-.493.14-.652.144-.143.32-.373.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.72-1.734-.987-2.374-.26-.623-.524-.539-.72-.549l-.614-.011c-.213 0-.56.08-.853.4-.294.32-1.12 1.093-1.12 2.667s1.147 3.094 1.307 3.307c.16.213 2.257 3.446 5.468 4.832.764.33 1.36.527 1.825.675.767.244 1.465.209 2.016.127.615-.092 1.894-.774 2.161-1.521.267-.747.267-1.387.187-1.521-.08-.133-.293-.213-.613-.373z"/>
     </svg>
   </a>

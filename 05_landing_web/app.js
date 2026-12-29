@@ -187,10 +187,10 @@
       btn.setAttribute("aria-pressed", isSelected ? "true" : "false");
       if (isSelected) {
         btn.classList.add("bg-brand-olive", "text-brand-cream", "border-brand-olive", "shadow-sm");
-        btn.classList.remove("bg-white", "text-brand-charcoal", "border-[#E6DDD0]");
+        btn.classList.remove("bg-white", "text-brand-charcoal", "border-[#E8DFD3]");
       } else {
         btn.classList.remove("bg-brand-olive", "text-brand-cream", "border-brand-olive", "shadow-sm");
-        btn.classList.add("bg-white", "text-brand-charcoal", "border-[#E6DDD0]");
+        btn.classList.add("bg-white", "text-brand-charcoal", "border-[#E8DFD3]");
       }
     });
 
