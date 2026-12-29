@@ -1,4 +1,5 @@
 {
+  "version": "2.0-anti-cortes",
   "project": "Campana Reseteo Enero - By ROMI (Playa del Carmen)",
   "tool": "Omni Flow",
   "output_directory": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow",
@@ -7,110 +8,107 @@
     "resolution": "1080x1920",
     "fps": 24,
     "format": "mp4",
-    "audio_note": "Generate natural ambient/foley audio if supported, otherwise mute/replace in Premiere Pro with 03_audio_vo_sfx_musica assets."
+    "recommended_clip_duration_seconds": 5,
+    "speech_pacing_rule": "Max 9 Spanish words per 5s clip (~2.2 words/sec = 3.4s max speech). Mandatory 0.3s lead-in and 0.8s+ silent end hold."
   },
   "global_rules": {
-    "text_policy": "STRICTLY NO ON-SCREEN TEXT, NO SUBTITLES, NO WATERMARKS, NO LOGOS. All animated typography and the By ROMI logo will be added cleanly inside Adobe Premiere Pro.",
-    "negative_prompt_global": "no on-screen text, no watermarks, no captions, no subtitles, no brand logos, no floating letters, no UI elements, no distorted hands, no extra fingers, no plastic food look, no blurry faces"
+    "recommended_mode": "prompt_silent_pro",
+    "text_policy": "STRICTLY NO ON-SCREEN TEXT, NO CAPTIONS, NO SUBTITLES, NO FLOATING EMOJIS, NO WATERMARKS, NO LOGOS. All subtitles, CTA, and the By ROMI logo are added cleanly inside Premiere Pro respecting Meta/TikTok safe zones (250px top, 380px bottom).",
+    "negative_prompt_global": "no on-screen text, no captions, no subtitles, no floating emojis, no watermarks, no brand logos, no floating letters, no UI elements, no cut-off speech, no abrupt cuts, no distorted hands, no extra fingers, no plastic food look, no blurry faces"
   },
   "continuity_anchors": {
-    "character_anchor": "Same 32-year-old Mexican woman, natural warm wheat skin tone, minimal natural makeup, dark brown hair tied in a casual low ponytail with a few soft face-framing strands, wearing a relaxed sage-green cotton t-shirt and small gold stud earrings, genuine expressive acting, natural UGC smartphone aesthetic.",
-    "location_anchor": "Same bright modern white-quartz kitchen in Playa del Carmen, Quintana Roo, light wood upper accents, stainless steel fridge and built-in microwave, lush tropical green palm glimpses softly out of focus through a large window, warm soft natural daylight."
+    "character_anchor": "Same 32-year-old Mexican woman, natural warm wheat skin tone, minimal natural makeup, dark brown hair tied in a casual low ponytail with soft face-framing strands, wearing a relaxed sage-green cotton t-shirt and small gold stud earrings, genuine warm expressive acting, natural UGC smartphone look.",
+    "location_anchor": "Same bright modern white-quartz kitchen in Playa del Carmen, Quintana Roo, light wood accents, stainless steel fridge and built-in microwave, soft blurred tropical green palms outside a large window, warm natural daylight."
   },
   "videos": [
     {
       "id": "video_1_ugc_25s",
-      "title": "Video 1 - UGC Problema / Solución (25s)",
-      "style": "Hyperrealistic vertical UGC, handheld iPhone 15 Pro look, subtle natural camera breathing, authentic home daylight, relatable tone.",
+      "title": "Video 1 - UGC Problema / Solución (25s = 5 escenas x 5s)",
       "total_duration_seconds": 25,
       "scenes": [
         {
           "scene_number": 1,
           "filename": "v1_escena1.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena1.mp4",
           "duration_seconds": 5,
-          "timecode_range": "00:00 - 00:05",
-          "shot_type": "Medium shot, natural eye-level handheld framing",
-          "action": "Opens nearly empty stainless fridge looking tired, sighs, glances doubtfully at smartphone in hand as if hesitating to order fast food.",
-          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, handheld smartphone style. A 32-year-old Mexican woman with dark brown hair in a casual low ponytail, wearing a relaxed sage-green cotton t-shirt and small gold stud earrings, stands in a bright modern white-quartz kitchen in Playa del Carmen with soft tropical daylight. She opens a nearly empty stainless steel refrigerator showing only a lonely lemon, half a bottle of water, and an empty container. Looking tired and slightly overwhelmed, she exhales a small sigh, closes the fridge door gently, and looks down doubtfully at the smartphone in her hand as if hesitating to order unhealthy fast food. Realistic skin texture, natural daylight, authentic home atmosphere, no on-screen text, no watermarks"
+          "previous_audit_issue": "Voice cut off at 4.000s mid-sentence ('...bajar de peso este'); burned-in top text invaded 250px danger zone.",
+          "safe_dialogue_es": "Todos queremos cuidarnos este enero.",
+          "word_count": 5,
+          "prompt_silent_pro": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, handheld smartphone look. A 32-year-old Mexican woman with dark brown hair in a casual low ponytail, wearing a relaxed sage-green cotton t-shirt and small gold studs, stands in a bright modern white-quartz kitchen in Playa del Carmen. 0.5s clean lead-in, she opens a nearly empty stainless steel refrigerator showing only a lemon, water pitcher, and empty jar, sighs gently looking tired, glances doubtfully at her smartphone as if hesitating to order fast food, and holds calm natural expression for the final 0.7s. Natural kitchen foley only, no dialogue, no speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, handheld smartphone look. Same 32-year-old Mexican woman in sage-green t-shirt with dark low ponytail in a bright white-quartz kitchen in Playa del Carmen. She opens a nearly empty fridge looking tired and glances at her phone. Natural neutral Mexican Spanish voice: start speaking at 0.3s, say EXACTLY 'Todos queremos cuidarnos este enero.', finish speaking completely by 3.6s, then close fridge calmly and hold a silent natural expression until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         },
         {
           "scene_number": 2,
           "filename": "v1_escena2.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena2.mp4",
           "duration_seconds": 5,
-          "timecode_range": "00:05 - 00:10",
-          "shot_type": "Medium-to-close-up following her hand smoothly",
-          "action": "Relieved expression, locks smartphone and sets it on white quartz counter, opens neatly organized freezer drawer and pulls out 3 crystal-clear vacuum-sealed gourmet healthy meal pouches.",
-          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, natural handheld smartphone style. Same 32-year-old Mexican woman in a relaxed sage-green cotton t-shirt with dark brown low ponytail in the same bright modern white-quartz kitchen in Playa del Carmen. Her expression shifts to calm relief as she clicks to lock her smartphone screen and sets it face-down on the white quartz countertop. She turns, pulls open a sleek, neatly organized freezer drawer stocked with rows of crystal-clear frozen vacuum-sealed gourmet healthy meal pouches showing colorful fresh ingredients (grilled chicken, broccoli, roasted carrots, brown rice, herbs). She happily grabs 3 clean vacuum-sealed pouches with both hands, each pouch completely unbranded with plain blank frosted white rectangular labels. Soft tropical daylight, crisp focus, no on-screen text, no watermarks"
+          "previous_audit_issue": "Tight audio tail at 3.938s; burned-in text near top margin.",
+          "safe_dialogue_es": "Pero nadie tiene tiempo de cocinar diario.",
+          "word_count": 7,
+          "prompt_silent_pro": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, handheld smartphone look. Same 32-year-old Mexican woman in relaxed sage-green cotton t-shirt in the same bright white-quartz kitchen in Playa del Carmen. 0.5s clean lead-in, her expression shifts to relief as she locks her smartphone, places it face-down on the white quartz counter, opens a neatly organized freezer drawer, and lifts 3 crystal-clear vacuum-sealed gourmet healthy meal pouches (completely blank white labels, zero text). Holds calm happy pose for final 0.7s. Natural kitchen foley only, no dialogue, no speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, handheld smartphone look. Same 32-year-old Mexican woman in sage-green t-shirt in the same white-quartz kitchen. She sets her phone down relieved and lifts crystal-clear vacuum-sealed healthy meal pouches with blank white labels from the freezer. Natural neutral Mexican Spanish voice: start speaking at 0.3s, say EXACTLY 'Pero nadie tiene tiempo de cocinar diario.', finish completely by 3.7s, hold silent relaxed smile until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         },
         {
           "scene_number": 3,
           "filename": "v1_escena3.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena3.mp4",
-          "duration_seconds": 6,
-          "timecode_range": "00:10 - 00:16",
-          "shot_type": "Crisp ASMR close-up montage cuts",
-          "action": "Puts vacuum-sealed meal pouch into modern microwave, closes door, takes out steaming pouch carefully, cuts top edge cleanly with kitchen scissors, pours juicy grilled chicken breast with roasted colorful vegetables and brown rice onto a matte off-white ceramic plate with rising steam.",
-          "prompt": "Hyperrealistic ASMR close-up vertical 9:16 video, 24fps, sharp macro detail, bright modern white-quartz kitchen in Playa del Carmen bathed in warm natural daylight. Hands of the same 32-year-old Mexican woman wearing a sage-green cotton t-shirt sleeve place a crystal-clear vacuum-sealed healthy meal pouch with a blank white label inside a sleek modern microwave and shut the door cleanly. Quick natural cut to her lifting the hot steaming pouch out by the corners, snipping the top sealed edge crisply with clean matte-black kitchen scissors, and gently pouring sizzling, juicy herb-grilled chicken breast, vibrant roasted seasonal vegetables (broccoli, bell peppers, zucchini, sweet carrots), and fluffy brown rice onto a matte off-white artisan ceramic plate. Delicate hot steam curls upward into the sunlight. Appetizing natural food textures, shallow depth of field, no on-screen text, no watermarks"
+          "duration_seconds": 5,
+          "previous_audit_issue": "Tight tail at 3.936s; burned-in text invaded bottom 380px danger zone.",
+          "safe_dialogue_es": "Esto me salvó: listo en tres minutos.",
+          "word_count": 7,
+          "prompt_silent_pro": "Hyperrealistic ASMR close-up vertical 9:16 video, 5 seconds, 24fps, warm daylight in the same white-quartz kitchen in Playa del Carmen. 0.5s lead-in, hands wearing sage-green sleeve place a clear vacuum-sealed meal pouch (blank white label) into a sleek microwave, close door smoothly, quick clean cut to steaming pouch being snipped open with black kitchen scissors and poured onto a matte cream ceramic plate showing juicy herb chicken, colorful roasted veggies, and brown rice with delicate rising steam held gently for final 0.7s. Crisp foley ASMR only, no dialogue, no speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Hyperrealistic ASMR close-up vertical 9:16 video, 5 seconds, 24fps, bright white-quartz kitchen. Hands put a clear vacuum-sealed healthy meal pouch in a modern microwave, then pour hot steaming grilled chicken, roasted veggies, and brown rice onto a matte cream plate. Natural neutral Mexican Spanish voiceover: start at 0.3s, say EXACTLY 'Esto me salvó: listo en tres minutos.', finish completely by 3.7s, let soft steam rise silently until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         },
         {
           "scene_number": 4,
           "filename": "v1_escena4.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena4.mp4",
-          "duration_seconds": 4,
-          "timecode_range": "00:16 - 00:20",
-          "shot_type": "Macro food close-up cutting to medium close-up reaction",
-          "action": "Close-up of fork cutting tender juicy grilled chicken and veggies, then same woman takes a bite and nods genuinely impressed and happy.",
-          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, warm natural daylight in the same bright modern white-quartz kitchen in Playa del Carmen. Starts with a mouthwatering macro close-up of a matte silver fork pressing and slicing smoothly through tender, juicy herb-grilled chicken breast, glistening roasted vegetables, and brown rice on a matte off-white ceramic plate with subtle rising steam. Smooth quick cut to a medium close-up of the same 32-year-old Mexican woman in a relaxed sage-green t-shirt with dark brown low ponytail taking a bite, pausing for a split second with eyebrows raised in genuine pleasant surprise, then smiling warmly and nodding impressed. Authentic joyful reaction, natural shallow depth of field, no on-screen text, no watermarks"
+          "duration_seconds": 5,
+          "previous_audit_issue": "Voice cut off mid-word at 4.000s ('Cada platillo está súper'); burned-in badge.",
+          "safe_dialogue_es": "Sabe increíble y está avalado por nutriólogo.",
+          "word_count": 7,
+          "prompt_silent_pro": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, warm sunlit white-quartz kitchen in Playa del Carmen. 0.5s lead-in, macro close-up of silver fork cutting tender juicy herb-grilled chicken and roasted vegetables on matte cream plate, clean cut to medium close-up of the same 32-year-old Mexican woman in sage-green t-shirt taking a bite, pausing with delighted eyebrows, nodding and smiling warmly for final 0.7s. Natural soft foley only, no dialogue, no speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, sunlit white-quartz kitchen. Fork slices juicy grilled chicken and veggies, quick cut to the same 32-year-old Mexican woman in sage-green t-shirt tasting a bite and nodding happily. Natural neutral Mexican Spanish voice: start at 0.3s, say EXACTLY 'Sabe increíble y está avalado por nutriólogo.', finish completely by 3.8s, hold silent joyful nod until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         },
         {
           "scene_number": 5,
           "filename": "v1_escena5.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena5.mp4",
           "duration_seconds": 5,
-          "timecode_range": "00:20 - 00:25",
-          "shot_type": "Medium close-up centered, clean space for Premiere end-card",
-          "action": "Holds vacuum-sealed pouch with completely blank clean white centered label (no text, ready for By ROMI logo) smiling warmly at camera.",
-          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, bright modern white-quartz kitchen in Playa del Carmen with soft tropical daylight and gentle blurred palm foliage in the background. Same 32-year-old Mexican woman in a relaxed sage-green cotton t-shirt with dark brown hair in a casual low ponytail smiles warmly and confidently directly into the camera. She holds up a crystal-clear vacuum-sealed gourmet healthy meal pouch chest-high facing the lens; the pouch features colorful visible healthy food and a completely blank, solid, clean white rectangular label centered on the front with zero printed text or graphics (ready for logo overlay in post-production). Frame keeps calm, airy upper and lower negative space for clean post-production end-card graphics, natural friendly micro-movements, no on-screen text, no watermarks"
+          "previous_audit_issue": "Voice cut off mid-word at 4.000s ('Pide tu paque...'); bottom text invaded 380px danger zone.",
+          "safe_dialogue_es": "Pide tu menú de enero hoy.",
+          "word_count": 6,
+          "prompt_silent_pro": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, bright white-quartz kitchen in Playa del Carmen with soft palm foliage blurred behind. 0.5s lead-in, same 32-year-old Mexican woman in relaxed sage-green cotton t-shirt smiles warmly directly at camera holding up a crystal-clear vacuum-sealed gourmet healthy meal pouch chest-high with a completely blank solid white centered label (zero text, ready for By ROMI logo overlay). Airy clean framing with negative space above and below, holds steady genuine smile through final 0.8s. Quiet room tone only, no dialogue, no speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Hyperrealistic UGC vertical 9:16 video, 5 seconds, 24fps, bright white-quartz kitchen in Playa del Carmen. Same 32-year-old Mexican woman in sage-green t-shirt smiles warmly holding a clear vacuum-sealed healthy meal pouch with a blank solid white centered label. Natural neutral Mexican Spanish voice: start at 0.3s, say EXACTLY 'Pide tu menú de enero hoy.', finish completely by 3.5s, keep smiling gently in silence until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         }
       ]
     },
     {
       "id": "video_2_directo_15s",
-      "title": "Video 2 - Respuesta Directa Food Porn (15s)",
-      "style": "High-end commercial culinary cinema, fast-paced direct response, crisp appetizing lighting, warm editorial color tone matching cream (#FAF6F0), terracotta (#7D3816), and fresh olive green (#3A6B4C).",
+      "title": "Video 2 - Respuesta Directa Food Porn (15s = 3 escenas x 5s)",
       "total_duration_seconds": 15,
       "scenes": [
         {
           "scene_number": 1,
           "filename": "v2_escena1.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v2_escena1.mp4",
           "duration_seconds": 5,
-          "timecode_range": "00:00 - 00:05",
-          "shot_type": "Dynamic overhead-to-45-degree smooth gimbal glide",
-          "action": "5 varied gourmet vacuum-sealed frozen meal pouches neatly arrayed on a sunlit white-quartz counter.",
-          "prompt": "High-end commercial food cinematography vertical 9:16 video, 24fps, crisp sunlit morning light. Smooth dynamic camera glide sweeping from overhead down to a 45-degree angle across 5 varied chef-prepared healthy gourmet meal pouches vacuum-sealed in crystal-clear pouches, neatly arranged diagonally on a bright white-quartz countertop in Playa del Carmen. Through the clear pouches, vibrant colorful meals are visible: herb-grilled chicken, seared salmon, roasted sweet potatoes, sautéed spinach, crisp broccoli, tricolor quinoa, and citrus dressings. Every pouch has a completely blank, solid, clean white rectangular label with zero text or graphics. Subtle fresh frost condensation sparkles in warm natural sunlight alongside small wooden and terracotta kitchen accents, no on-screen text, no watermarks"
+          "safe_dialogue_es": "Come sano en enero sin cocinar.",
+          "word_count": 6,
+          "prompt_silent_pro": "High-end commercial culinary cinema vertical 9:16, 5 seconds, 24fps, crisp morning daylight. Smooth gimbal glide from overhead to 45-degree angle over 5 varied gourmet vacuum-sealed frozen meal pouches neatly arrayed on a sunlit white-quartz counter in Playa del Carmen (grilled chicken, seared salmon, roasted sweet potato, broccoli, quinoa), each with a completely blank solid white label. 0.5s smooth lead-in, calm 0.7s end hold. Ambient foley only, no dialogue, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Commercial culinary vertical 9:16, 5 seconds, 24fps. Smooth glide over 5 varied vacuum-sealed healthy meal pouches with blank white labels on a sunlit white-quartz counter. Neutral Mexican Spanish voiceover: start at 0.3s, say EXACTLY 'Come sano en enero sin cocinar.', finish by 3.5s, hold visual smoothly until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         },
         {
           "scene_number": 2,
           "filename": "v2_escena2.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v2_escena2.mp4",
           "duration_seconds": 5,
-          "timecode_range": "00:05 - 00:10",
-          "shot_type": "Energetic match-cut close-up food porn",
-          "action": "Match-cut from sliding a vacuum-sealed pouch into a modern microwave straight to a glistening steaming ceramic plate of gourmet healthy food.",
-          "prompt": "High-end commercial food porn vertical 9:16 video, 24fps, warm directional coastal sunlight. Fast energetic visual match-cut: clean hands slide a crystal-clear vacuum-sealed meal pouch with a blank white label onto the glass turntable of a sleek built-in microwave; seamless snap match-cut in the exact same circular framing to a matte off-white stoneware ceramic plate piled with a glistening chef-crafted healthy dish—sliced juicy herb chicken breast, charred golden-edge roasted broccoli and carrots, fluffy brown rice, a light drizzle of olive herb glaze—with delicate ribbons of hot steam rising dramatically in crisp backlit sunlight. Ultra-appetizing textures, slow subtle push-in, rich natural colors, no on-screen text, no watermarks"
+          "safe_dialogue_es": "Del congelador al plato en tres minutos.",
+          "word_count": 7,
+          "prompt_silent_pro": "High-end commercial food porn vertical 9:16, 5 seconds, 24fps, warm coastal backlight. Energetic match-cut placing a clear vacuum-sealed pouch (blank white label) into a sleek microwave snapping cleanly to a steaming matte off-white ceramic plate of glistening herb-grilled chicken, charred broccoli, roasted carrots, and fluffy brown rice with curls of hot steam rising. Calm 0.7s end hold. Crisp kitchen foley only, no dialogue, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Commercial food porn vertical 9:16, 5 seconds, 24fps. Match-cut from placing vacuum-sealed meal pouch into microwave to steaming matte ceramic plate of grilled chicken, veggies, and rice. Neutral Mexican Spanish voiceover: start at 0.3s, say EXACTLY 'Del congelador al plato en tres minutos.', finish by 3.7s, let steam rise quietly until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         },
         {
           "scene_number": 3,
           "filename": "v2_escena3.mp4",
-          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v2_escena3.mp4",
           "duration_seconds": 5,
-          "timecode_range": "00:10 - 00:15",
-          "shot_type": "Slow cinematic hero push-in on luminous dining table",
-          "action": "Bright luminous table with 3 freshly plated artisanal dishes and a neat stack of vacuum-sealed pouches with clean blank white labels.",
-          "prompt": "High-end editorial culinary vertical 9:16 video, 24fps, bright luminous coastal daylight in Playa del Carmen with soft palm shadows across a light warm stone dining table (#FAF6F0 tone). Slow cinematic push-in showcasing a gorgeous spread of 3 freshly plated healthy chef-signature dishes in matte cream ceramic bowls and plates (grilled chicken bowl with roasted veggies and brown rice, herb-crusted salmon with asparagus and quinoa, lean turkey medallions with sweet potato mash and greens), positioned right next to a neat vertical stack of 4 crystal-clear vacuum-sealed frozen meal pouches featuring completely blank, clean white rectangular labels with zero printed text. Fresh linen napkin, subtle warm terracotta ceramic accent, airy calm frame space for post-production logo card, no on-screen text, no watermarks"
+          "safe_dialogue_es": "Entregas en Playa del Carmen. Pide hoy.",
+          "word_count": 7,
+          "prompt_silent_pro": "High-end editorial culinary vertical 9:16, 5 seconds, 24fps, bright coastal daylight in Playa del Carmen with soft palm shadows across a warm cream stone table (#FAF6F0 tone). Slow cinematic push-in on 3 plated chef-signature healthy dishes alongside a neat stack of clear vacuum-sealed pouches with completely blank solid white labels, cream linen napkin, subtle terracotta ceramic accent, calm airy space for logo end-card, steady 0.8s end hold. Quiet room tone only, no dialogue, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts",
+          "prompt_with_native_vo_safe": "Editorial culinary vertical 9:16, 5 seconds, 24fps. Slow push-in over 3 plated gourmet healthy meals and stacked vacuum-sealed pouches with blank white labels on a sunlit cream stone table. Neutral Mexican Spanish voiceover: start at 0.3s, say EXACTLY 'Entregas en Playa del Carmen. Pide hoy.', finish by 3.7s, hold calmly until 5.0s. NEVER cut off speech, no on-screen text, no captions, no emojis, no watermarks, no abrupt cuts"
         }
       ]
     }
