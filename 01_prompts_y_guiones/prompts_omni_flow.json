@@ -1,0 +1,118 @@
+{
+  "project": "Campana Reseteo Enero - By ROMI (Playa del Carmen)",
+  "tool": "Omni Flow",
+  "output_directory": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow",
+  "technical_specs": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 24,
+    "format": "mp4",
+    "audio_note": "Generate natural ambient/foley audio if supported, otherwise mute/replace in Premiere Pro with 03_audio_vo_sfx_musica assets."
+  },
+  "global_rules": {
+    "text_policy": "STRICTLY NO ON-SCREEN TEXT, NO SUBTITLES, NO WATERMARKS, NO LOGOS. All animated typography and the By ROMI logo will be added cleanly inside Adobe Premiere Pro.",
+    "negative_prompt_global": "no on-screen text, no watermarks, no captions, no subtitles, no brand logos, no floating letters, no UI elements, no distorted hands, no extra fingers, no plastic food look, no blurry faces"
+  },
+  "continuity_anchors": {
+    "character_anchor": "Same 32-year-old Mexican woman, natural warm wheat skin tone, minimal natural makeup, dark brown hair tied in a casual low ponytail with a few soft face-framing strands, wearing a relaxed sage-green cotton t-shirt and small gold stud earrings, genuine expressive acting, natural UGC smartphone aesthetic.",
+    "location_anchor": "Same bright modern white-quartz kitchen in Playa del Carmen, Quintana Roo, light wood upper accents, stainless steel fridge and built-in microwave, lush tropical green palm glimpses softly out of focus through a large window, warm soft natural daylight."
+  },
+  "videos": [
+    {
+      "id": "video_1_ugc_25s",
+      "title": "Video 1 - UGC Problema / Solución (25s)",
+      "style": "Hyperrealistic vertical UGC, handheld iPhone 15 Pro look, subtle natural camera breathing, authentic home daylight, relatable tone.",
+      "total_duration_seconds": 25,
+      "scenes": [
+        {
+          "scene_number": 1,
+          "filename": "v1_escena1.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena1.mp4",
+          "duration_seconds": 5,
+          "timecode_range": "00:00 - 00:05",
+          "shot_type": "Medium shot, natural eye-level handheld framing",
+          "action": "Opens nearly empty stainless fridge looking tired, sighs, glances doubtfully at smartphone in hand as if hesitating to order fast food.",
+          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, handheld smartphone style. A 32-year-old Mexican woman with dark brown hair in a casual low ponytail, wearing a relaxed sage-green cotton t-shirt and small gold stud earrings, stands in a bright modern white-quartz kitchen in Playa del Carmen with soft tropical daylight. She opens a nearly empty stainless steel refrigerator showing only a lonely lemon, half a bottle of water, and an empty container. Looking tired and slightly overwhelmed, she exhales a small sigh, closes the fridge door gently, and looks down doubtfully at the smartphone in her hand as if hesitating to order unhealthy fast food. Realistic skin texture, natural daylight, authentic home atmosphere, no on-screen text, no watermarks"
+        },
+        {
+          "scene_number": 2,
+          "filename": "v1_escena2.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena2.mp4",
+          "duration_seconds": 5,
+          "timecode_range": "00:05 - 00:10",
+          "shot_type": "Medium-to-close-up following her hand smoothly",
+          "action": "Relieved expression, locks smartphone and sets it on white quartz counter, opens neatly organized freezer drawer and pulls out 3 crystal-clear vacuum-sealed gourmet healthy meal pouches.",
+          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, natural handheld smartphone style. Same 32-year-old Mexican woman in a relaxed sage-green cotton t-shirt with dark brown low ponytail in the same bright modern white-quartz kitchen in Playa del Carmen. Her expression shifts to calm relief as she clicks to lock her smartphone screen and sets it face-down on the white quartz countertop. She turns, pulls open a sleek, neatly organized freezer drawer stocked with rows of crystal-clear frozen vacuum-sealed gourmet healthy meal pouches showing colorful fresh ingredients (grilled chicken, broccoli, roasted carrots, brown rice, herbs). She happily grabs 3 clean vacuum-sealed pouches with both hands, each pouch completely unbranded with plain blank frosted white rectangular labels. Soft tropical daylight, crisp focus, no on-screen text, no watermarks"
+        },
+        {
+          "scene_number": 3,
+          "filename": "v1_escena3.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena3.mp4",
+          "duration_seconds": 6,
+          "timecode_range": "00:10 - 00:16",
+          "shot_type": "Crisp ASMR close-up montage cuts",
+          "action": "Puts vacuum-sealed meal pouch into modern microwave, closes door, takes out steaming pouch carefully, cuts top edge cleanly with kitchen scissors, pours juicy grilled chicken breast with roasted colorful vegetables and brown rice onto a matte off-white ceramic plate with rising steam.",
+          "prompt": "Hyperrealistic ASMR close-up vertical 9:16 video, 24fps, sharp macro detail, bright modern white-quartz kitchen in Playa del Carmen bathed in warm natural daylight. Hands of the same 32-year-old Mexican woman wearing a sage-green cotton t-shirt sleeve place a crystal-clear vacuum-sealed healthy meal pouch with a blank white label inside a sleek modern microwave and shut the door cleanly. Quick natural cut to her lifting the hot steaming pouch out by the corners, snipping the top sealed edge crisply with clean matte-black kitchen scissors, and gently pouring sizzling, juicy herb-grilled chicken breast, vibrant roasted seasonal vegetables (broccoli, bell peppers, zucchini, sweet carrots), and fluffy brown rice onto a matte off-white artisan ceramic plate. Delicate hot steam curls upward into the sunlight. Appetizing natural food textures, shallow depth of field, no on-screen text, no watermarks"
+        },
+        {
+          "scene_number": 4,
+          "filename": "v1_escena4.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena4.mp4",
+          "duration_seconds": 4,
+          "timecode_range": "00:16 - 00:20",
+          "shot_type": "Macro food close-up cutting to medium close-up reaction",
+          "action": "Close-up of fork cutting tender juicy grilled chicken and veggies, then same woman takes a bite and nods genuinely impressed and happy.",
+          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, warm natural daylight in the same bright modern white-quartz kitchen in Playa del Carmen. Starts with a mouthwatering macro close-up of a matte silver fork pressing and slicing smoothly through tender, juicy herb-grilled chicken breast, glistening roasted vegetables, and brown rice on a matte off-white ceramic plate with subtle rising steam. Smooth quick cut to a medium close-up of the same 32-year-old Mexican woman in a relaxed sage-green t-shirt with dark brown low ponytail taking a bite, pausing for a split second with eyebrows raised in genuine pleasant surprise, then smiling warmly and nodding impressed. Authentic joyful reaction, natural shallow depth of field, no on-screen text, no watermarks"
+        },
+        {
+          "scene_number": 5,
+          "filename": "v1_escena5.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v1_escena5.mp4",
+          "duration_seconds": 5,
+          "timecode_range": "00:20 - 00:25",
+          "shot_type": "Medium close-up centered, clean space for Premiere end-card",
+          "action": "Holds vacuum-sealed pouch with completely blank clean white centered label (no text, ready for By ROMI logo) smiling warmly at camera.",
+          "prompt": "Hyperrealistic UGC vertical 9:16 video, 24fps, bright modern white-quartz kitchen in Playa del Carmen with soft tropical daylight and gentle blurred palm foliage in the background. Same 32-year-old Mexican woman in a relaxed sage-green cotton t-shirt with dark brown hair in a casual low ponytail smiles warmly and confidently directly into the camera. She holds up a crystal-clear vacuum-sealed gourmet healthy meal pouch chest-high facing the lens; the pouch features colorful visible healthy food and a completely blank, solid, clean white rectangular label centered on the front with zero printed text or graphics (ready for logo overlay in post-production). Frame keeps calm, airy upper and lower negative space for clean post-production end-card graphics, natural friendly micro-movements, no on-screen text, no watermarks"
+        }
+      ]
+    },
+    {
+      "id": "video_2_directo_15s",
+      "title": "Video 2 - Respuesta Directa Food Porn (15s)",
+      "style": "High-end commercial culinary cinema, fast-paced direct response, crisp appetizing lighting, warm editorial color tone matching cream (#FAF6F0), terracotta (#7D3816), and fresh olive green (#3A6B4C).",
+      "total_duration_seconds": 15,
+      "scenes": [
+        {
+          "scene_number": 1,
+          "filename": "v2_escena1.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v2_escena1.mp4",
+          "duration_seconds": 5,
+          "timecode_range": "00:00 - 00:05",
+          "shot_type": "Dynamic overhead-to-45-degree smooth gimbal glide",
+          "action": "5 varied gourmet vacuum-sealed frozen meal pouches neatly arrayed on a sunlit white-quartz counter.",
+          "prompt": "High-end commercial food cinematography vertical 9:16 video, 24fps, crisp sunlit morning light. Smooth dynamic camera glide sweeping from overhead down to a 45-degree angle across 5 varied chef-prepared healthy gourmet meal pouches vacuum-sealed in crystal-clear pouches, neatly arranged diagonally on a bright white-quartz countertop in Playa del Carmen. Through the clear pouches, vibrant colorful meals are visible: herb-grilled chicken, seared salmon, roasted sweet potatoes, sautéed spinach, crisp broccoli, tricolor quinoa, and citrus dressings. Every pouch has a completely blank, solid, clean white rectangular label with zero text or graphics. Subtle fresh frost condensation sparkles in warm natural sunlight alongside small wooden and terracotta kitchen accents, no on-screen text, no watermarks"
+        },
+        {
+          "scene_number": 2,
+          "filename": "v2_escena2.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v2_escena2.mp4",
+          "duration_seconds": 5,
+          "timecode_range": "00:05 - 00:10",
+          "shot_type": "Energetic match-cut close-up food porn",
+          "action": "Match-cut from sliding a vacuum-sealed pouch into a modern microwave straight to a glistening steaming ceramic plate of gourmet healthy food.",
+          "prompt": "High-end commercial food porn vertical 9:16 video, 24fps, warm directional coastal sunlight. Fast energetic visual match-cut: clean hands slide a crystal-clear vacuum-sealed meal pouch with a blank white label onto the glass turntable of a sleek built-in microwave; seamless snap match-cut in the exact same circular framing to a matte off-white stoneware ceramic plate piled with a glistening chef-crafted healthy dish—sliced juicy herb chicken breast, charred golden-edge roasted broccoli and carrots, fluffy brown rice, a light drizzle of olive herb glaze—with delicate ribbons of hot steam rising dramatically in crisp backlit sunlight. Ultra-appetizing textures, slow subtle push-in, rich natural colors, no on-screen text, no watermarks"
+        },
+        {
+          "scene_number": 3,
+          "filename": "v2_escena3.mp4",
+          "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow\\v2_escena3.mp4",
+          "duration_seconds": 5,
+          "timecode_range": "00:10 - 00:15",
+          "shot_type": "Slow cinematic hero push-in on luminous dining table",
+          "action": "Bright luminous table with 3 freshly plated artisanal dishes and a neat stack of vacuum-sealed pouches with clean blank white labels.",
+          "prompt": "High-end editorial culinary vertical 9:16 video, 24fps, bright luminous coastal daylight in Playa del Carmen with soft palm shadows across a light warm stone dining table (#FAF6F0 tone). Slow cinematic push-in showcasing a gorgeous spread of 3 freshly plated healthy chef-signature dishes in matte cream ceramic bowls and plates (grilled chicken bowl with roasted veggies and brown rice, herb-crusted salmon with asparagus and quinoa, lean turkey medallions with sweet potato mash and greens), positioned right next to a neat vertical stack of 4 crystal-clear vacuum-sealed frozen meal pouches featuring completely blank, clean white rectangular labels with zero printed text. Fresh linen napkin, subtle warm terracotta ceramic accent, airy calm frame space for post-production logo card, no on-screen text, no watermarks"
+        }
+      ]
+    }
+  ]
+}

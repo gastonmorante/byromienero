@@ -1,0 +1,52 @@
+{
+  "campaign": {
+    "name": "Reseteo Enero",
+    "agency": "NegocioUp",
+    "date_range": {
+      "start": "2026-01-01",
+      "end": "2026-01-31"
+    },
+    "city": "Playa del Carmen, Quintana Roo",
+    "product": "Comida diaria saludable de autor, congelada y empacada al vacío (supervisada y avalada por nutriólogo)"
+  },
+  "variables": {
+    "NOMBRE_MARCA": "By ROMI",
+    "COLOR_PRIMARIO_MARCA": "#7D3816",
+    "COLOR_ACENTO_CTA": "#3A6B4C",
+    "COLOR_FONDO_CALIDO": "#FAF6F0",
+    "COLOR_TEXTO": "#1F2937",
+    "RUTA_LOGO_PNG": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\00_brand\\firma_ok-removebg-preview.png",
+    "WHATSAPP_VENTAS": "+522711049733",
+    "WHATSAPP_LINK_BASE": "https://wa.me/522711049733",
+    "GHL_WEBHOOK_URL": "PENDIENTE",
+    "META_PIXEL_ID": "PENDIENTE",
+    "TIKTOK_PIXEL_ID": "PENDIENTE",
+    "RUTA_PROYECTO_LOCAL": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC"
+  },
+  "branding_rules": {
+    "logo_file": "firma_ok-removebg-preview.png",
+    "logo_treatment": "Trazos finos en café terracota (#7D3816) sobre fondo transparente. Nunca colocar sobre fondos oscuros o videos saturados; siempre sobre fondo #FAF6F0 / #FFFFFF o dentro de una pastilla blanca/crema con opacidad del 92%.",
+    "video_text_policy": "Todos los videos generados en Omni Flow deben ir SIN TEXTO INCRUSTADO para que Adobe Premiere Pro aplique textos animados dinámicos limpios."
+  },
+  "directories": {
+    "root": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC",
+    "brand": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\00_brand",
+    "prompts_y_guiones": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\01_prompts_y_guiones",
+    "video_omni_flow": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\02_video_omni_flow",
+    "audio_vo_sfx_musica": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\03_audio_vo_sfx_musica",
+    "imagenes_nano_banana": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\04_imagenes_nano_banana",
+    "landing_web": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\05_landing_web",
+    "premiere_project": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\06_premiere_project",
+    "exports_finales": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\07_exports_finales"
+  },
+  "ghl_tag": "reseteo-enero-byromi-pdc",
+  "environment_audit": {
+    "filesystem_and_shell": "active (Windows PowerShell 5.1)",
+    "premiere_pro_mcp": "installed_and_connected_to_server (bridge CEP currently unreachable; open Premiere Pro > Window > Extensions > MCP Bridge -> Running before Phase 3, or use ExtendScript .jsx fallback)",
+    "nano_banana_image_generator": "active (native image-generator subagent powered by Nano Banana)",
+    "omni_flow": "not_connected (will generate prompts_omni_flow.json in Phase 1)",
+    "google_stitch": "not_connected (will generate Google Stitch UI prompt + full HTML5/Tailwind/JS code in Phase 2)",
+    "gohighlevel": "not_connected (GHL_WEBHOOK_URL pending; will generate webhook-ready integration + ghl_workflow_setup.md in Phase 2)",
+    "audio_tts_sfx_music": "not_connected (will generate guion_audio.md and SFX/music asset list in Phase 1)"
+  }
+}

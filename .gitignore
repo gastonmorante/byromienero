@@ -1,0 +1,20 @@
+# Archivos temporales del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Caché y autoguardados de Adobe Premiere Pro
+Adobe Premiere Pro Auto-Save/
+Adobe Premiere Pro Video Previews/
+Adobe Premiere Pro Audio Previews/
+Media Cache/
+Media Cache Files/
+*.pek
+*.cfa
+
+# Logs / archivos temporales de editores
+*.log
+*.tmp
+
+# Nota: Los activos de campaña (.mp4, .wav, .mp3, .png, .prproj, .jsx, .srt, .json, .html, .js, .md)
+# se mantienen rastreados. Si algún video crudo o export supera 100 MB, considera Git LFS o ignorarlo aquí.

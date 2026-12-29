@@ -1,0 +1,151 @@
+{
+  "project_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\06_premiere_project\\Campana_Enero_ByROMI.prproj",
+  "brand_rules": {
+    "logo_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\00_brand\\firma_ok-removebg-preview.png",
+    "cream_pill_overlay": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\06_premiere_project\\assets_graficos\\pastilla_crema_92_1080x1920.png",
+    "safe_zone_guide": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\06_premiere_project\\assets_graficos\\safe_zone_guide_1080x1920.png",
+    "pill_color": "#FAF6F0",
+    "pill_opacity_percent": 92,
+    "cta_accent_color": "#3A6B4C",
+    "primary_brand_color": "#7D3816",
+    "shadow_color": "#1F2937"
+  },
+  "sequence_defaults": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "pixel_aspect_ratio": 1.0,
+    "audio_sample_rate_hz": 48000,
+    "j_l_cut_overlap_frames": 5,
+    "j_l_cut_overlap_seconds": 0.208
+  },
+  "subtitle_style": {
+    "safe_margin_top_px": 250,
+    "safe_margin_bottom_px": 380,
+    "safe_margin_right_px": 120,
+    "anchor_y_px": 1340,
+    "base_color": "#FAF6F0",
+    "highlight_color": "#3A6B4C",
+    "shadow": {
+      "color": "#1F2937",
+      "opacity": 0.55,
+      "blur_px": 14,
+      "distance_px": 4
+    },
+    "font_recommended": "Plus Jakarta Sans Bold / Montserrat Bold",
+    "font_size_px": 62,
+    "keywords_to_highlight": [
+      "sin cocinar",
+      "enero",
+      "congelador",
+      "empacada al vacío",
+      "3 minutos",
+      "Sin súper ni trastes",
+      "nutriólogo",
+      "By ROMI",
+      "Playa del Carmen",
+      "WhatsApp"
+    ]
+  },
+  "audio_ducking": {
+    "music_file": "musica_enero.mp3",
+    "vo_level_db": -1.5,
+    "music_during_vo_db": -20,
+    "music_closing_db": -10,
+    "sfx_level_range_db": [-10, -6],
+    "fade_out_seconds": 0.5
+  },
+  "sequences": [
+    {
+      "name": "SEQ_ByROMI_Video1_UGC_25s",
+      "duration_seconds": 25,
+      "export_output": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\07_exports_finales\\ByROMI_Enero_Video1_UGC_25s.mp4",
+      "srt_file": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\06_premiere_project\\subtitulos\\SEQ_ByROMI_Video1_UGC_25s.srt",
+      "v1_clips": [
+        { "file": "v1_escena1.mp4", "start_s": 0.0, "end_s": 5.0 },
+        { "file": "v1_escena2.mp4", "start_s": 5.0, "end_s": 10.0, "j_cut_frames": 5 },
+        { "file": "v1_escena3.mp4", "start_s": 10.0, "end_s": 16.0, "l_cut_frames": 5 },
+        { "file": "v1_escena4.mp4", "start_s": 16.0, "end_s": 20.0, "j_cut_frames": 5 },
+        { "file": "v1_escena5.mp4", "start_s": 20.0, "end_s": 25.0, "l_cut_frames": 5 }
+      ],
+      "v2_pill": { "file": "pastilla_crema_92_1080x1920.png", "start_s": 20.0, "end_s": 25.0, "fade_in_frames": 12 },
+      "v3_logo": {
+        "file": "firma_ok-removebg-preview.png",
+        "start_s": 20.0,
+        "end_s": 25.0,
+        "center_xy": [540, 920],
+        "scale_start_pct": 82,
+        "scale_end_pct": 100,
+        "fade_in_frames": 12,
+        "scale_in_frames": 14
+      },
+      "v4_qa_guide": { "file": "safe_zone_guide_1080x1920.png", "start_s": 0.0, "end_s": 25.0, "muted": true },
+      "a1_vo": { "file": "vo_video1_ugc_25s.wav", "start_s": 0.0, "end_s": 25.0 },
+      "a2_music": {
+        "file": "musica_enero.mp3",
+        "start_s": 0.0,
+        "end_s": 25.0,
+        "keyframes_db": [
+          { "time_s": 0.0, "db": -16 },
+          { "time_s": 0.4, "db": -20 },
+          { "time_s": 19.6, "db": -20 },
+          { "time_s": 20.2, "db": -10 },
+          { "time_s": 24.4, "db": -10 },
+          { "time_s": 25.0, "db": -60 }
+        ]
+      },
+      "a3_a4_sfx": [
+        { "track": "A3", "file": "sfx_refri.wav", "start_s": 0.2, "gain_db": -8 },
+        { "track": "A4", "file": "sfx_whoosh.wav", "start_s": 4.9, "gain_db": -9 },
+        { "track": "A3", "file": "sfx_refri.wav", "start_s": 6.8, "gain_db": -9 },
+        { "track": "A3", "file": "sfx_microondas_beep.wav", "start_s": 11.2, "gain_db": -7 },
+        { "track": "A3", "file": "sfx_tijeras.wav", "start_s": 13.0, "gain_db": -6 },
+        { "track": "A4", "file": "sfx_vapor.wav", "start_s": 14.2, "gain_db": -8 },
+        { "track": "A4", "file": "sfx_whoosh.wav", "start_s": 19.9, "gain_db": -8 }
+      ]
+    },
+    {
+      "name": "SEQ_ByROMI_Video2_Directo_15s",
+      "duration_seconds": 15,
+      "export_output": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\07_exports_finales\\ByROMI_Enero_Video2_Directo_15s.mp4",
+      "srt_file": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\06_premiere_project\\subtitulos\\SEQ_ByROMI_Video2_Directo_15s.srt",
+      "v1_clips": [
+        { "file": "v2_escena1.mp4", "start_s": 0.0, "end_s": 5.0 },
+        { "file": "v2_escena2.mp4", "start_s": 5.0, "end_s": 10.0, "j_cut_frames": 4 },
+        { "file": "v2_escena3.mp4", "start_s": 10.0, "end_s": 15.0, "l_cut_frames": 5 }
+      ],
+      "v2_pill": { "file": "pastilla_crema_92_1080x1920.png", "start_s": 10.0, "end_s": 15.0, "fade_in_frames": 12 },
+      "v3_logo": {
+        "file": "firma_ok-removebg-preview.png",
+        "start_s": 10.0,
+        "end_s": 15.0,
+        "center_xy": [540, 920],
+        "scale_start_pct": 82,
+        "scale_end_pct": 100,
+        "fade_in_frames": 12,
+        "scale_in_frames": 14
+      },
+      "v4_qa_guide": { "file": "safe_zone_guide_1080x1920.png", "start_s": 0.0, "end_s": 15.0, "muted": true },
+      "a1_vo": { "file": "vo_video2_directo_15s.wav", "start_s": 0.0, "end_s": 15.0 },
+      "a2_music": {
+        "file": "musica_enero.mp3",
+        "start_s": 0.0,
+        "end_s": 15.0,
+        "keyframes_db": [
+          { "time_s": 0.0, "db": -16 },
+          { "time_s": 0.4, "db": -20 },
+          { "time_s": 9.6, "db": -20 },
+          { "time_s": 10.2, "db": -10 },
+          { "time_s": 14.4, "db": -10 },
+          { "time_s": 15.0, "db": -60 }
+        ]
+      },
+      "a3_a4_sfx": [
+        { "track": "A4", "file": "sfx_whoosh.wav", "start_s": 4.8, "gain_db": -8 },
+        { "track": "A3", "file": "sfx_microondas_beep.wav", "start_s": 5.5, "gain_db": -7 },
+        { "track": "A4", "file": "sfx_vapor.wav", "start_s": 6.6, "gain_db": -8 },
+        { "track": "A4", "file": "sfx_whoosh.wav", "start_s": 9.9, "gain_db": -8 }
+      ]
+    }
+  ]
+}

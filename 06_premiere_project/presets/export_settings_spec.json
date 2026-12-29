@@ -1,0 +1,40 @@
+{
+  "preset_name": "ByROMI_Enero_Vertical_H264_1080x1920",
+  "platforms": ["Meta Ads (Reels / Stories / Feed)", "TikTok Ads"],
+  "video": {
+    "format": "H.264",
+    "container": "mp4",
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "pixel_aspect_ratio": 1.0,
+    "frame_rate": 24,
+    "field_order": "Progressive",
+    "profile": "High",
+    "level": "4.2",
+    "bitrate_encoding": "VBR, 2 pass",
+    "target_bitrate_mbps": 12,
+    "max_bitrate_mbps": 15,
+    "color_space": "Rec. 709",
+    "render_max_depth": true,
+    "use_max_render_quality": true
+  },
+  "audio": {
+    "codec": "AAC",
+    "bitrate_kbps": 320,
+    "sample_rate_hz": 48000,
+    "channels": "Stereo",
+    "loudness_target_lufs": -14,
+    "true_peak_dbtp": -1.5
+  },
+  "outputs": [
+    {
+      "sequence": "SEQ_ByROMI_Video1_UGC_25s",
+      "output_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\07_exports_finales\\ByROMI_Enero_Video1_UGC_25s.mp4"
+    },
+    {
+      "sequence": "SEQ_ByROMI_Video2_Directo_15s",
+      "output_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\07_exports_finales\\ByROMI_Enero_Video2_Directo_15s.mp4"
+    }
+  ]
+}

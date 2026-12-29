@@ -1,0 +1,57 @@
+{
+  "project": "Campana Reseteo Enero - By ROMI (Playa del Carmen)",
+  "tool": "Nano Banana 3 (native image-generator)",
+  "output_directory": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\04_imagenes_nano_banana",
+  "brand_palette": {
+    "primary_terracotta": "#7D3816",
+    "accent_cta_olive_green": "#3A6B4C",
+    "warm_editorial_cream": "#FAF6F0",
+    "body_text_charcoal": "#1F2937"
+  },
+  "logo_reservation_rule": "Do NOT invent or render any brand logo. Leave a clean, uncluttered warm cream (#FAF6F0) area on the bottom-left (above safe margins on 9:16) so the real firma_ok-removebg-preview.png logo can be composited cleanly with full contrast.",
+  "assets": [
+    {
+      "filename": "ad_meta_4x5.png",
+      "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\04_imagenes_nano_banana\\ad_meta_4x5.png",
+      "aspect_ratio": "4:5",
+      "recommended_resolution": "1080x1350",
+      "placement": "Meta Ads Feed (Instagram / Facebook)",
+      "spanish_overlays": {
+        "badge_top": "Envíos en Playa del Carmen",
+        "seal": "Avalado por Nutriólogo",
+        "headline": "¿Otra vez 'el lunes empiezo'? Baja los excesos de diciembre sin cocinar ni un minuto."
+      },
+      "logo_safe_space": "Bottom-left corner, clean flat warm cream (#FAF6F0) card/space, no text or props inside it, zero invented logos.",
+      "prompt": "Editorial commercial graphic ad design, 4:5 vertical aspect ratio (1080x1350). Overhead flat-lay split composition divided by a crisp diagonal or straight clean editorial line: LEFT 35% shows a slightly desaturated chaotic kitchen sink countertop with stacked dirty pots, greasy pan, messy mismatched plastic tupperware lids, clutter conveying exhausting meal-prep stress. RIGHT 65% shows a vibrant, warm sunlit light stone and cream (#FAF6F0) table featuring a freshly plated steaming healthy chef meal (herb-grilled chicken breast, colorful roasted veggies, brown rice in a matte off-white ceramic bowl) alongside a crystal-clear vacuum-sealed meal pouch with a blank white label and fresh linen napkin. Warm artisanal color palette strictly matching By ROMI: terracotta cacao (#7D3816), healthy olive green (#3A6B4C), warm editorial cream (#FAF6F0), and charcoal text (#1F2937). Include crisp, spotless Spanish graphic typography overlays with perfect spelling and accents: (1) Top pill badge in olive green (#3A6B4C) with cream white text: 'Envíos en Playa del Carmen'; (2) Circular minimalist seal badge in terracotta (#7D3816) and cream (#FAF6F0): 'Avalado por Nutriólogo'; (3) Bold clean editorial headline placed on a subtle warm cream (#FAF6F0) area in charcoal (#1F2937) with key accent in olive green (#3A6B4C) or terracotta (#7D3816): '¿Otra vez ''el lunes empiezo''? Baja los excesos de diciembre sin cocinar ni un minuto.' STRICTLY leave a clean, empty, uncluttered warm cream (#FAF6F0) rectangular corner space in the bottom-left for mounting an external logo later. Do NOT draw or invent any logo or watermark. Ultra-crisp commercial advertising quality, photorealistic food textures, flawless Spanish orthography."
+    },
+    {
+      "filename": "ad_stories_9x16.png",
+      "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\04_imagenes_nano_banana\\ad_stories_9x16.png",
+      "aspect_ratio": "9:16",
+      "recommended_resolution": "1080x1920",
+      "placement": "Instagram Stories / Reels & TikTok Spark/Feed Ads",
+      "safe_zones": {
+        "top_clear_px": 250,
+        "bottom_clear_px": 380,
+        "note": "Keep all headlines, badges, seals, and logo reserved area strictly inside the central safe zone (between 13% from top and 20% from bottom)."
+      },
+      "spanish_overlays": {
+        "badge_top": "Envíos en Playa del Carmen",
+        "seal": "Avalado por Nutriólogo",
+        "headline": "¿Otra vez 'el lunes empiezo'? Baja los excesos de diciembre sin cocinar ni un minuto."
+      },
+      "logo_safe_space": "Bottom-left INSIDE the safe zone (above the bottom 380px / 20% clear margin), clean uncluttered warm cream (#FAF6F0) space, zero invented logos.",
+      "prompt": "Editorial commercial vertical graphic ad design, 9:16 aspect ratio (1080x1920) adapted for Instagram Stories, Reels, and TikTok with strict social media safe zones (leave top 13% / 250px and bottom 20% / 380px completely free of text, badges, or important details, keeping only soft background texture there). Vertical split editorial overhead flat-lay inside the central focus area: left-upper/diagonal 35% shows messy chaotic dirty pots and mismatched plastic tupperware (slightly muted cool tone); right-main 65% shows a warm sunlit gourmet healthy meal plate (steaming herb-grilled chicken, colorful roasted vegetables, brown rice in matte cream ceramic) next to a crystal-clear vacuum-sealed meal pouch with a blank white label on a warm cream stone surface (#FAF6F0). Brand palette strictly: terracotta cacao (#7D3816), healthy olive green (#3A6B4C), warm cream (#FAF6F0), and charcoal text (#1F2937). Include crisp spotless Spanish typography strictly inside the central safe zone (between 13% from top and 20% from bottom): (1) Pill badge in olive green (#3A6B4C) with cream text: 'Envíos en Playa del Carmen'; (2) Minimalist circular seal badge in terracotta (#7D3816) and cream (#FAF6F0): 'Avalado por Nutriólogo'; (3) Bold editorial headline on a clean warm cream (#FAF6F0) panel in charcoal (#1F2937): '¿Otra vez ''el lunes empiezo''? Baja los excesos de diciembre sin cocinar ni un minuto.' STRICTLY reserve a clean empty warm cream (#FAF6F0) space on the bottom-left just ABOVE the bottom 20% safe margin for later logo mounting. Do NOT draw or invent any logo, signature, or watermark. Ultra-crisp commercial ad quality, photorealistic lighting, flawless Spanish spelling and accents."
+    },
+    {
+      "filename": "landing_hero_16x9.png",
+      "target_path": "C:\\Proyectos\\Campana_Enero_ByROMI_PDC\\04_imagenes_nano_banana\\landing_hero_16x9.png",
+      "aspect_ratio": "16:9",
+      "recommended_resolution": "1920x1080",
+      "placement": "Landing Page Hero Background / Visual (05_landing_web)",
+      "spanish_overlays": null,
+      "text_policy": "STRICTLY ZERO TEXT, ZERO LOGOS, ZERO BADGES, ZERO WATERMARKS.",
+      "prompt": "Luminous high-end editorial food photography, 16:9 horizontal widescreen aspect ratio. Clean bright coastal sunlit kitchen countertop in Playa del Carmen made of warm light cream travertine/quartz stone (#FAF6F0 tone). Subject framed cleanly on the RIGHT 60% of the composition: a freshly plated gourmet healthy signature dish in a matte off-white artisan stoneware plate (sliced juicy herb-grilled chicken breast, vibrant roasted seasonal vegetables, fluffy brown rice and quinoa, delicate microgreens, subtle rising warmth), accompanied neatly beside it by 2 crystal-clear vacuum-sealed gourmet frozen meal pouches lying angled cleanly with plain blank solid white labels (zero text or markings on labels), a folded natural cream linen napkin, and a small matte terracotta ceramic pinch bowl (#7D3816 accent). Subtle soft tropical palm leaf daylight shadows across the warm background. LEFT 40% is generous, airy, clean uncluttered warm cream (#FAF6F0) negative space ideal for website hero typography overlay. Natural editorial lighting, shallow depth of field, ultra-sharp appetizing food texture. STRICTLY NO text, NO typography, NO letters, NO labels with writing, NO badges, NO logos, NO watermarks."
+    }
+  ]
+}
