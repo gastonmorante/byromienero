@@ -53,5 +53,47 @@
       "text_policy": "STRICTLY ZERO TEXT, ZERO LOGOS, ZERO BADGES, ZERO WATERMARKS.",
       "prompt": "Luminous high-end editorial food photography, 16:9 horizontal widescreen aspect ratio. Clean bright coastal sunlit kitchen countertop in Playa del Carmen made of warm light cream travertine/quartz stone (#FAF6F0 tone). Subject framed cleanly on the RIGHT 60% of the composition: a freshly plated gourmet healthy signature dish in a matte off-white artisan stoneware plate (sliced juicy herb-grilled chicken breast, vibrant roasted seasonal vegetables, fluffy brown rice and quinoa, delicate microgreens, subtle rising warmth), accompanied neatly beside it by 2 crystal-clear vacuum-sealed gourmet frozen meal pouches lying angled cleanly with plain blank solid white labels (zero text or markings on labels), a folded natural cream linen napkin, and a small matte terracotta ceramic pinch bowl (#7D3816 accent). Subtle soft tropical palm leaf daylight shadows across the warm background. LEFT 40% is generous, airy, clean uncluttered warm cream (#FAF6F0) negative space ideal for website hero typography overlay. Natural editorial lighting, shallow depth of field, ultra-sharp appetizing food texture. STRICTLY NO text, NO typography, NO letters, NO labels with writing, NO badges, NO logos, NO watermarks."
     }
+  ],
+  "editorial_real_product_upgrades": [
+    {
+      "filename": "editorial_01_bolsas_congeladas_byromi.png",
+      "source_real_photo": "04_imagenes_nano_banana/fotos_reales_whatsapp/foto_05.jpg",
+      "output_paths": [
+        "04_imagenes_nano_banana/producto_editorial/editorial_01_bolsas_congeladas_byromi.png",
+        "07_exports_finales/producto_editorial/editorial_01_bolsas_congeladas_byromi.png"
+      ],
+      "final_resolution": "1080x1350",
+      "enhancement": "Preserva las 3 bolsas congeladas reales y las etiquetas 'By ROMI / HECHO CON AMOR' con QR; elimina marcas de terceros (HiCOZY/BPA Free) y eleva el entorno a travertino crema #FAF6F0 con luz tropical, lino, romero y cuenco terracota."
+    },
+    {
+      "filename": "editorial_02_salmon_listo_para_servir.png",
+      "source_real_photo": "04_imagenes_nano_banana/fotos_reales_whatsapp/foto_03.jpg",
+      "output_paths": [
+        "04_imagenes_nano_banana/producto_editorial/editorial_02_salmon_listo_para_servir.png",
+        "07_exports_finales/producto_editorial/editorial_02_salmon_listo_para_servir.png"
+      ],
+      "final_resolution": "1080x1350",
+      "enhancement": "Reemplata el salmón real al romero, bastones de zanahoria y puré con paprika sobre cerámica artesanal crema mate con vapor suave, servilleta de lino, tenedor cepillado y cuenco terracota."
+    },
+    {
+      "filename": "editorial_03_fajitas_aguacate_listo.png",
+      "source_real_photo": "04_imagenes_nano_banana/fotos_reales_whatsapp/foto_09.jpg",
+      "output_paths": [
+        "04_imagenes_nano_banana/producto_editorial/editorial_03_fajitas_aguacate_listo.png",
+        "07_exports_finales/producto_editorial/editorial_03_fajitas_aguacate_listo.png"
+      ],
+      "final_resolution": "1080x1350",
+      "enhancement": "Reemplata las fajitas reales de pollo con cebolla caramelizada, pimientos tricolor y medio aguacate fresco en bowl cerámico crema mate sobre travertino soleado con limón, cilantro y acento terracota."
+    },
+    {
+      "filename": "editorial_04_paquete_semanal_5_platillos.png",
+      "source_real_photo": "04_imagenes_nano_banana/fotos_reales_whatsapp/foto_08.jpg",
+      "output_paths": [
+        "04_imagenes_nano_banana/producto_editorial/editorial_04_paquete_semanal_5_platillos.png",
+        "07_exports_finales/producto_editorial/editorial_04_paquete_semanal_5_platillos.png"
+      ],
+      "final_resolution": "1080x1350",
+      "enhancement": "Preserva los 5 platillos reales de la semana en vajilla artesanal crema mate (bowls y platos divididos) sobre mesa de piedra crema #FAF6F0 con sombras de palmera, lino y hierbas frescas."
+    }
   ]
 }
